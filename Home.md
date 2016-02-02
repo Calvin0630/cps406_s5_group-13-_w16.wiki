@@ -11,6 +11,7 @@ The ATM provides facilities to:
 * Display current balance
 
 The user has to:
+
 1. Offer up their card to the reader. The display then asks the user to enter their PIN, via
 the keyboard. Alternatively the user has also the option to use his cell phone as
 identification, via NFC.
