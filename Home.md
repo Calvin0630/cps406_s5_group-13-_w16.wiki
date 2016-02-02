@@ -7,7 +7,6 @@ keyboard. The keyboard has numeric buttons, an enter key, a cancel key and a cle
 both the left and right of the screen are three buttons that allow selection of any options
 displayed on the screen. The ATM is connected to the bank over the network.
 The ATM provides facilities to:
-
 ● Withdraw cash
 
 ● Display the current balance.
