@@ -1,4 +1,11 @@
-1. Display Balance: Displays user's current bank balance in account
+1. Display Balance
+Brief Description: Displays user's current bank balance in account. Use case is selected as an option by the user from the menu of the ATM.
+Actors: User(Primary) ATM (Secondary)
+Triggers: User select the Display Balance option at the main menu of the ATM
+Flow of Events:
+
+
+
 2. Get Denominations: Allows user to select which values of bills ($5, $10, $20, $50, $100) they would like their withdrawal in.
 3. PIN input limit: Sets a timer as well as tries available to the user to input pin. If time limit or pin attempts is reached card is disabled for a set amount of time.
 4. Update Balance: Updates user's bank account balance after withdrawal transaction has occurred.
