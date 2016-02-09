@@ -5,3 +5,4 @@
 5. Scan for NFC: Enables ATM's NFC capabilities to search for nearby NFC signals from phone.
 6. Display Options: Displays available options for user to select
 7. Confirm selection: Displays message summarizing user's input and asks for confirmation (either Yes or No)
+8. 
