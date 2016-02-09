@@ -42,6 +42,8 @@ Use Cases
 * SYSTEM asks if USER wants to do anything else
 * USER selects "no"
 * SYSTEM gives back card, returns to card prompt
+
+
 **Special Requirements**: None
 **Preconditions**: 
 **Success Postconditions**:
@@ -64,11 +66,13 @@ Use Cases
 * SYSTEM asks if USER wants to do anything else
 * USER selects "no"
 * SYSTEM gives back card, returns to card prompt
-**Special Requirements**: None
-**Preconditions**: 
-**Success Postconditions**:
-**Failure Postconditions**:
-**Extension Points**:
+
+
+<br />**Special Requirements**: None
+<br />**Preconditions**: 
+<br />**Success Postconditions**:
+<br />**Failure Postconditions**:
+<br />**Extension Points**:
    
 <h4>4 Change Language </h4>
 **Desc**: This use case describes the change language process<br />
@@ -84,11 +88,13 @@ Use Cases
 * SYSTEM gives options for other languages
 * USER selects a language
 * SYSTEM goes back to operation options
+
+
 **Special Requirements**: None
-**Preconditions**: 
-**Success Postconditions**:
-**Failure Postconditions**:
-**Extension Points**:
+<br />**Preconditions**: 
+<br />**Success Postconditions**:
+<br />**Failure Postconditions**:
+<br />**Extension Points**:
 
 <h4>5 Check amount in account(s)</h4>
 **Desc**: This use case describes the check amount process<br />
@@ -107,11 +113,11 @@ Use Cases
 * SYSTEM asks if USER wants to do anything else
 * USER selects "no"
 * SYSTEM gives back card, returns to card prompt
-**Special Requirements**: None
-**Preconditions**: 
-**Success Postconditions**:
-**Failure Postconditions**:
-**Extension Points**:
+<br />**Special Requirements**: None
+<br />**Preconditions**: 
+<br />**Success Postconditions**:
+<br />**Failure Postconditions**:
+<br />**Extension Points**:
 
 <h4>6 Credit Card/Insurance/Electronic Bill Payment</h4>
 **Desc**: This use case describes the bill paying process<br />
@@ -130,8 +136,8 @@ Use Cases
 * USER enters amount to pay and hits "OK"
 * SYSTEM checks bank account amount > bill amount if so then proceed to ask USER if they want to do anything else, otherwise error screen displays "Insufficient funds, please select other account" and returns to previous screen
 * SYSTEM exits
-**Special Requirements**: None
-**Preconditions**: 
-**Success Postconditions**:
-**Failure Postconditions**:
-**Extension Points**:
+<br />**Special Requirements**: None
+<br />**Preconditions**: 
+<br />**Success Postconditions**:
+<br />**Failure Postconditions**:
+<br />**Extension Points**:
