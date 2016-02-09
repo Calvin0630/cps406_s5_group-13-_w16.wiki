@@ -1,6 +1,6 @@
 Use Cases
 
-<h4>1 Withdraw Money<br /></h4>
+<h4>1 Withdraw Money</h4>
 **Desc**: This use case describes the withdrawal process<br />
 **Actors**:User (Primary) and System(Secondary)<br />
 **Trigs**:User selects the withdrawal option from the operations screen to start this use case.<br />
@@ -72,7 +72,7 @@ Use Cases
 * USER selects a language
 * SYSTEM goes back to operation options
 
-<h4>  5 Check amount in account(s) </h4>
+<h4>5 Check amount in account(s)</h4>
 **Desc**: This use case describes the check amount process<br />
 **Actors**:User (Primary) and System(Secondary)<br />
 **Trigs**:User selects the check amount option from the operations screen to start this use case.<br />
@@ -89,3 +89,21 @@ Use Cases
 * SYSTEM asks if USER wants to do anything else
 * USER selects "no"
 * SYSTEM gives back card, returns to card prompt
+
+<h4>6 Credit Card/Insurance/Electronic Bill Payment</h4>
+**Desc**: This use case describes the bill paying process<br />
+**Actors**:User (Primary) and System(Secondary)<br />
+**Trigs**:User selects the pay bill option from the operations screen to start this use case.<br />
+**Flow of Events**<br />
+* SYSTEM prompts for card 
+* USER puts card in slot/taps for NFC
+* SYSTEM prompts for PIN
+* USER enters PIN
+* SYSTEM shows all operation options   
+* USER presses "Pay Bill"
+* SYSTEM lists all accounts associated with USER
+* USER selects account to pay off (credit card/insurance/bill)
+* SYSTEM lists amount owed and shows textfield for USER to enter amount to pay
+* USER enters amount to pay and hits "OK"
+* SYSTEM checks bank account amount > bill amount if so then proceed to ask USER if they want to do anything else, otherwise error screen displays "Insufficient funds, please select other account" and returns to previous screen
+* SYSTEM exits
