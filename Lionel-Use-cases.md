@@ -8,3 +8,4 @@
 8. Prompt for Card/Phone: ATM prompts the user to insert card or pair with NFC. Could light a light on the ATM near the card slot as well as display a message on display.
 9. Print Receipt: Prints information about user's withdrawal. Includes current balance as well as amount withdrawn.
 10. Display Instructions: Displays instructions to user depending on current page/option user is on.
+11. Select Account: Allows user to select which account to draw from, chequeing savings etc.
