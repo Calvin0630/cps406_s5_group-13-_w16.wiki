@@ -4,7 +4,7 @@ Use Cases
 **Desc**: This use case describes the withdrawal process<br />
 **Actors**:User (Primary) and System(Secondary)<br />
 **Trigs**:User selects the withdrawal option from the operations screen to start this use case.<br />
-**Flow of Events**<br />
+**Flow of Events**
 * SYSTEM prompts for card/taps for NFC
 * USER puts card in slot/taps for NFC
 * SYSTEM prompts for PIN
@@ -22,7 +22,7 @@ Use Cases
 **Desc**: This use case describes the money transfer process<br />
 **Actors**:User (Primary) and System(Secondary)<br />
 **Trigs**:User selects the transfer option from the operations screen to start this use case.<br />
-**Flow of Events**<br />
+**Flow of Events**
 * SYSTEM prompts for card/taps for NFC
 * USER puts card in slot
 * SYSTEM prompts for PIN
@@ -44,8 +44,8 @@ Use Cases
 **Desc**: This use case describes the depositing process<br />
 **Actors**:User (Primary) and System(Secondary)<br />
 **Trigs**:User selects the deposit option from the operations screen to start this use case.<br />
-**Flow of Events**<br />
-* SYSTEM prompts for card 
+**Flow of Events**
+* SYSTEM prompts for card
 * USER puts card in slot/taps for NFC
 * SYSTEM prompts for PIN
 * USER enters PIN
@@ -61,7 +61,7 @@ Use Cases
 **Desc**: This use case describes the change language process<br />
 **Actors**:User (Primary) and System(Secondary)<br />
 **Trigs**:User selects the change language option from the operations screen to start this use case.<br />
-**Flow of Events**<br />
+**Flow of Events**
 * SYSTEM prompts for card 
 * USER puts card in slot/taps for NFC
 * SYSTEM prompts for PIN
@@ -76,7 +76,7 @@ Use Cases
 **Desc**: This use case describes the check amount process<br />
 **Actors**:User (Primary) and System(Secondary)<br />
 **Trigs**:User selects the check amount option from the operations screen to start this use case.<br />
-**Flow of Events**<br />
+**Flow of Events**
 * SYSTEM prompts for card 
 * USER puts card in slot/taps for NFC
 * SYSTEM prompts for PIN
@@ -94,7 +94,7 @@ Use Cases
 **Desc**: This use case describes the bill paying process<br />
 **Actors**:User (Primary) and System(Secondary)<br />
 **Trigs**:User selects the pay bill option from the operations screen to start this use case.<br />
-**Flow of Events**<br />
+*Flow of Events*
 * SYSTEM prompts for card 
 * USER puts card in slot/taps for NFC
 * SYSTEM prompts for PIN
