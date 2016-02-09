@@ -1,7 +1,7 @@
 AF = Alternate flow
 
 User taps with NFC phone  
-AF: Incorrect information on NFC phone
+AF: Incorrect information on NFC phone / Inactivity timeout  
 
 User uses card  
 AF: Card read error (Such as card upside down or backwards)
