@@ -15,7 +15,9 @@ Use Cases
 * USER selects account
 * SYSTEM asks amount, gives presets (10, 20, 40, 60, 80, CUSTOM)
 * USER selects option (if CUSTOM then dialog box opens for USER to enter number)
-* SYSTEM checks if enough total > withdraw_amount if yes give money/ask if receipt wanted, exit if no dialog error box, go back to option screen for withdraw<br />
+* SYSTEM checks if enough total > withdraw_amount if yes give money/ask if receipt wanted, exit if no dialog error box, go back to option screen for withdraw
+
+
 <br />**Special Requirements**: None
 <br />**Preconditions**: 
 <br />**Success Postconditions**:
@@ -136,6 +138,8 @@ Use Cases
 * USER enters amount to pay and hits "OK"
 * SYSTEM checks bank account amount > bill amount if so then proceed to ask USER if they want to do anything else, otherwise error screen displays "Insufficient funds, please select other account" and returns to previous screen
 * SYSTEM exits
+
+
 <br />**Special Requirements**: None
 <br />**Preconditions**: 
 <br />**Success Postconditions**:
