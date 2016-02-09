@@ -72,16 +72,20 @@ Use Cases
 * USER selects a language
 * SYSTEM goes back to operation options
 
-  5.  Check amount in account(s)
-      SYSTEM prompts for card 
-      USER puts card in slot/taps for NFC
-      SYSTEM prompts for PIN
-      USER enters PIN
-      System shows all operation options   
-      USER presses "Check Account"
-      SYSTEM lists all accounts USER has
-      USER selects chequing/savings/etc.
-      SYSTEM prints amount to screen/receipt
-      SYSTEM asks if USER wants to do anything else
-      USER selects "no"
-      SYSTEM gives back card, returns to card prompt
+<h4>  5 Check amount in account(s) </h4>
+**Desc**: This use case describes the check amount process<br />
+**Actors**:User (Primary) and System(Secondary)<br />
+**Trigs**:User selects the check amount option from the operations screen to start this use case.<br />
+**Flow of Events**<br />
+* SYSTEM prompts for card 
+* USER puts card in slot/taps for NFC
+* SYSTEM prompts for PIN
+* USER enters PIN
+* SYSTEM shows all operation options   
+* USER presses "Check Account"
+* SYSTEM lists all accounts USER has
+* USER selects chequing/savings/etc.
+* SYSTEM prints amount to screen/receipt
+* SYSTEM asks if USER wants to do anything else
+* USER selects "no"
+* SYSTEM gives back card, returns to card prompt
