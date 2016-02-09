@@ -7,4 +7,4 @@
 7. Confirm selection: Displays message summarizing user's input and asks for confirmation (either Yes or No)
 8. Prompt for Card/Phone: ATM prompts the user to insert card or pair with NFC. Could light a light on the ATM near the card slot as well as display a message on display.
 9. Print Receipt: Prints information about user's withdrawal. Includes current balance as well as amount withdrawn.
-10. 
+10. Display Instructions: Displays instructions to user depending on current page/option user is on.
