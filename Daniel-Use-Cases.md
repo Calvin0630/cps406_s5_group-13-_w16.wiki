@@ -11,7 +11,8 @@ AF: Incorrect PIN / Inactivity Timeout
 
 User withdraws  
 AF: Invalid amount (0 or > Balance)  
-AF: Over account limit
+AF: Over account limit  
+AF: Machine capacity
 
 User Deposits  
 AF: Invalid amount (0 or > Max ATM deposit)
