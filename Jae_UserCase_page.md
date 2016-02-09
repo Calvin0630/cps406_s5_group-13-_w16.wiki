@@ -1,4 +1,4 @@
-Use Case - Jae Duk Seo 
+Use Case - Jae Duk Seo is so cool
 
 Some random situation that the user may face.
 1. The customer may be in a hurry and it would be nice for him to have a system, where when he can just push a button and the money will come out. 
