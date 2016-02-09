@@ -16,8 +16,11 @@ Use Cases
 * SYSTEM asks amount, gives presets (10, 20, 40, 60, 80, CUSTOM)
 * USER selects option (if CUSTOM then dialog box opens for USER to enter number)
 * SYSTEM checks if enough total > withdraw_amount if yes give money/ask if receipt wanted, exit if no dialog error box, go back to option screen for withdraw
-
-
+**Special Requirements**: None
+**Preconditions**: 
+**Success Postconditions**:
+**Failure Postconditions**:
+**Extension Points**:
 <h4>2 Transfer Money</h4>
 **Desc**: This use case describes the money transfer process<br />
 **Actors**:User (Primary) and System(Secondary)<br />
@@ -39,6 +42,11 @@ Use Cases
 * SYSTEM asks if USER wants to do anything else
 * USER selects "no"
 * SYSTEM gives back card, returns to card prompt
+**Special Requirements**: None
+**Preconditions**: 
+**Success Postconditions**:
+**Failure Postconditions**:
+**Extension Points**:
 
 <h4>3 Deposit Cheque</h4>
 **Desc**: This use case describes the depositing process<br />
@@ -56,6 +64,11 @@ Use Cases
 * SYSTEM asks if USER wants to do anything else
 * USER selects "no"
 * SYSTEM gives back card, returns to card prompt
+**Special Requirements**: None
+**Preconditions**: 
+**Success Postconditions**:
+**Failure Postconditions**:
+**Extension Points**:
    
 <h4>4 Change Language </h4>
 **Desc**: This use case describes the change language process<br />
@@ -71,6 +84,11 @@ Use Cases
 * SYSTEM gives options for other languages
 * USER selects a language
 * SYSTEM goes back to operation options
+**Special Requirements**: None
+**Preconditions**: 
+**Success Postconditions**:
+**Failure Postconditions**:
+**Extension Points**:
 
 <h4>5 Check amount in account(s)</h4>
 **Desc**: This use case describes the check amount process<br />
@@ -89,6 +107,11 @@ Use Cases
 * SYSTEM asks if USER wants to do anything else
 * USER selects "no"
 * SYSTEM gives back card, returns to card prompt
+**Special Requirements**: None
+**Preconditions**: 
+**Success Postconditions**:
+**Failure Postconditions**:
+**Extension Points**:
 
 <h4>6 Credit Card/Insurance/Electronic Bill Payment</h4>
 **Desc**: This use case describes the bill paying process<br />
@@ -107,3 +130,8 @@ Use Cases
 * USER enters amount to pay and hits "OK"
 * SYSTEM checks bank account amount > bill amount if so then proceed to ask USER if they want to do anything else, otherwise error screen displays "Insufficient funds, please select other account" and returns to previous screen
 * SYSTEM exits
+**Special Requirements**: None
+**Preconditions**: 
+**Success Postconditions**:
+**Failure Postconditions**:
+**Extension Points**:
