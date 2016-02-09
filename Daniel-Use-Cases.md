@@ -1,25 +1,19 @@
 AF = Alternate flow
 
-User taps with NFC phone
-
+User taps with NFC phone  
 AF: Incorrect information on NFC phone
 
-User uses card
-
+User uses card  
 AF: Card read error (Such as card upside down or backwards)
 
-User enters pin
-
+User enters pin  
 AF: Incorrect PIN / Inactivity Timeout
 
-User withdraws
-
-AF: Invalid amount (0 or > Balance)
-
+User withdraws  
+AF: Invalid amount (0 or > Balance)  
 AF: Over account limit
 
-User Deposits
-
+User Deposits  
 AF: Invalid amount (0 or > Max ATM deposit)
 
 Check Balance
