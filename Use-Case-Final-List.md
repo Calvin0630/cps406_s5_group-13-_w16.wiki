@@ -1,9 +1,5 @@
 AF* Additional Function
-1. User accessing with phone.
-   
-1.1 User press a button asking to let the machine know that they want to access with a phone
-1.2 The machine ask the user for security. 
-
+1. User accessing with phone.   
 2. AF: Incorrect information on NFC phone / Inactivity timeout
 3. User accessing with card
 4. AF: Card read error (Such as card upside down or backwards)
