@@ -1,21 +1,21 @@
-AF* Additional Function
-1. User accessing with phone.   
-2. AF: Incorrect information on NFC phone / Inactivity timeout
-3. User accessing with card
-4. AF: Card read error (Such as card upside down or backwards)
-5. User enters pin
-6. AF: Incorrect PIN / Inactivity Timeout
-7. User withdrawing money
-8. AF: Invalid amount (0 or > Balance)
-9. AF: Over account limit
-10. AF: Machine capacity
-11. User deposits cash
-12. User deposits cheque
-13. AF: Invalid amount (0 or > Max ATM deposit)
-14. Check Balance
-15. Change PIN
-16. Select Account: Allows user to select which account to draw from, chequeing savings etc.
-17. Print Receipt: Prints information about user's withdrawal. Includes current balance as well as amount withdrawn.
-18. Transfer Money between accounts
-19. Change Display Language
-20. Credit Card/Insurance/Electronic Bill Payment
+> > AF* Additional Function
+> 1. User accessing with phone.   
+> 2. AF: Incorrect information on NFC phone / Inactivity timeout
+> 3. User accessing with card
+> 4. AF: Card read error (Such as card upside down or backwards)
+> 5. User enters pin
+> 6. AF: Incorrect PIN / Inactivity Timeout
+> 7. User withdrawing money
+> 8. AF: Invalid amount (0 or > Balance)
+> 9. AF: Over account limit
+> 10. AF: Machine capacity
+> 11. User deposits cash
+> 12. User deposits cheque
+> 13. AF: Invalid amount (0 or > Max ATM deposit)
+> 14. Check Balance
+> 15. Change PIN
+> 16. Select Account: Allows user to select which account to draw from, chequeing savings etc.
+> 17. Print Receipt: Prints information about user's withdrawal. Includes current balance as well as amount withdrawn.
+> 18. Transfer Money between accounts
+> 19. Change Display Language
+> 20. Credit Card/Insurance/Electronic Bill Payment
