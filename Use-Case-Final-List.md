@@ -10,10 +10,14 @@
      b.Ask the user if they want to cancel the operation and go back to home.<br/>
      c.Tell the user before the time being out that there is about 10 seconds left on the session. <br/>
 
-`> 3. User accessing with card`
+`> 3. User accessing with card`<br/>
+a.Ask the user for the input method.<br/>
+b.After the user have selected let the user input the card.<br/>
 
 
-`> 4. AF: Card read error (Such as card upside down or backwards)`
+`> 4. AF: Card read error (Such as card upside down or backwards)`<br/>
+a. Tell the user about the type of the error<br/>
+b.spit the Card out telling the operation was not successful and ask the user once more to input the card.<br/>
 
 
 `> 5. User enters pin`
