@@ -104,7 +104,6 @@ Triggers - the user sends signal to the machine that they want to deposit money 
 Flow of Events<br/>
 
 a. The user press a button where it lets the machine know, that the deposit sequence must begin. <br/>
-
 b. The machine send a panel to the user asking the method of their input. <br/>
 c. The user selects their option and the process continues. <br/>
 d. The machine send the corresponding panel to the user to continue. <br/>
@@ -119,10 +118,22 @@ j. The user select their option and continues on. <br/>
 `> 12. User deposits cheque`
 
 
-`> 13. AF: Invalid amount (0 or > Max ATM deposit)`
+`> 13. AF: Invalid amount (0 or > Max ATM deposit)`<br/>
 
 
-`> 14. Check Balance`
+
+`> 14. Check Balance`<br/>
+Primary User : user<br/>
+Secondary user : ATM<br/>
+Trigger - the user lets the machine know that the check balance process must be activated by pressing a button.<br/> 
+
+Flow of Events <br/>
+a. The user lets the machine know to begin the process of check balance. <br/>
+b. The machine starts to search for the users matching ID in the database. <br/>
+d. The machine brings back the corresponding amount of money from the database (which have the matching ID)<br/>
+e. The machine send the user a panel with all of the information and displays it. <br/>
+f. The machine also give the user choice to whether exit of execute another process.<br/>
+h. The user checks the amount, and select one of the option to continue. <br/>
 
 
 `> 15. Change PIN`
