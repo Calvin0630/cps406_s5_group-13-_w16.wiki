@@ -2,13 +2,30 @@
 
 
 `> 1. User accessing with phone.   `<br/>
-   1.1 User press a button asking to let the machine know that they want to access with a phone<br/>
-   1.2 The machine ask the user for security.<br/>
+Primary user : User<br/>
+Secondary user : ATM<br/>
+Trigger - the user selects the option to access their account with their phone. <br/>
+
+Flow of Events <br/>
+a. The user notice the machine, that they want to access their account with their phone. <br/>
+b. The machine process the signal from the user. <br/>
+c. The machines checks the ID of the user and bring back data from the data base. <br/>
+d. The machine send back a panel with some personal information on the panel. (retrieved by the database)<br/>
+e. The user is asked to put password in order to access the account. <br/>
+f. The machine checks the password and continues to process.  <br/>
+
 
 `> 2. AF: Incorrect information on NFC phone / Inactivity timeout`<br/>
-     a.Ask the user once more of the correct information<br/>
-     b.Ask the user if they want to cancel the operation and go back to home.<br/>
-     c.Tell the user before the time being out that there is about 10 seconds left on the session. <br/>
+Primary User : ATM<br/>
+Secondary User : user <br/>
+Trigger - invalid input of the user`s password. <br/>
+
+Flow of Events.<br/>
+a. The machine checks the password, compare it with the password in the database. <br/>
+b. The machine signals the incorrect signal. <br/>
+c. The machine sends the user with a message telling that they have inputted an invalid password. <br/>
+d. The machine gives a choice whether to continue on or to exit. <br/>
+d. If the user chooses to continue the process above (after e) is repeated. <br/>
 
 `> 3. User accessing with card`<br/>
 a.Ask the user for the input method.<br/>
