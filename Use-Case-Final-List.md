@@ -92,8 +92,29 @@ c. If the user reenters the amount, the above process is once again executed. <b
 `> 10. AF: Machine capacity`
 
 
-`> 11. User deposits cash`
+`> 11. User deposits cash`<br/>
 
+Primary user : user<br/>
+
+Secondary User : ATM <br/>
+
+Triggers - the user sends signal to the machine that they want to deposit money to their account. <br/>
+
+
+Flow of Events<br/>
+
+a. The user press a button where it lets the machine know, that the deposit sequence must begin. <br/>
+
+b. The machine send a panel to the user asking the method of their input. <br/>
+c. The user selects their option and the process continues. <br/>
+d. The machine send the corresponding panel to the user to continue. <br/>
+e. The machine ask for the money to be inputted to the retrieving box. <br/>
+f. The machine counts the money, and how much they have inputted. <br/>
+g. The machines ask for a confirmation regarding the amount of money, it have counted. <br/>
+h. The user confirms the amount. <br/>
+g. The machine increments the data that represent the amount of money the user have in the database. <br/>
+i. The machine informs the user and ask whether to exit or to do another operation. <br/>
+j. The user select their option and continues on. <br/>
 
 `> 12. User deposits cheque`
 
