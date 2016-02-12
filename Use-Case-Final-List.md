@@ -20,19 +20,56 @@ a. Tell the user about the type of the error<br/>
 b.spit the Card out telling the operation was not successful and ask the user once more to input the card.<br/>
 
 
-`> 5. User enters pin`
+`> 5. User enters pin`<br/>
+Primary User : User<br/>
+Secondary User : The ATM machine that reacts to the user<br/>
+Triggers - User wants to access the next step of their process, however there is security matter involved.<br/>
+
+Flow of Events<br/>
+a. The user is asked by the machine of a pin number that they have. <br/>
+b. The user inputs the number, the machine make the password appear as *.<br/>
+c. The user presses the next button to go to the next step.<br/>
 
 
-`> 6. AF: Incorrect PIN / Inactivity Timeout`
+`> 6. AF: Incorrect PIN / Inactivity Timeout`<br/>
+Primary User : ATM<br/>
+Secondary User : the user who inputted the wrong pin/ user who waited too long. <br/>
+Triggers - the user either inputted a wrong pin number or they waited too long, so the system have terminated. <br/>
 
+Flow of Events<br/>
+a. The machine tells the user that their password is wrong. <br/>
+b. The machine give a choice to the user whether to go back or to input the number again. <br/>
+c. The user chooses any option to proceed. <br/>
 
-`> 7. User withdrawing money`
+a. The machine tells the user that their session is over, and the user have start from the beginning. <br/>
+b. The machine give a choice to the user either to start again or to exit.<br/>
+c. The user chooses any option to proceed. <br/>
 
+`> 7. User withdrawing money`<br/>
+Primary User : User<br/>
+Secondary User : ATM<br/>
+Triggers - the user press a button to get the money out of their account. <br/>
 
-`> 8. AF: Invalid amount (0 or > Balance)`
+Flow of Events<br/>
+a. The user presses a button to withdraw money. <br/>
+b. The machine ask the user for the amount. <br/>
+c. User inputs the amount of money they want. <br/>
+d. The machine checks for the amount and check if it`s a valid amount (eg. multiple of 2)<br/>
+e. The machine checks ahead if the user`s account have enough cash. <br/>
+f. The machine withdraws the money. <br/>
+g. The machine asks the user if they want a receipt or just to exit. <br/>
+h. The user chooses their option and continues. <br/>
 
+`> 8. AF: Invalid amount (0 or > Balance), Over account limit``<br/>
+Primary user : ATM<br/>
+Secondary User : User who didn't input a valid amount.<br/>
+Triggers - when the user inputs invalid amount of money, from the withdrawing process. <br/>
 
-`> 9. AF: Over account limit`
+Flow of Events<br/>
+a. The machine notice the user that the amount of money that they inputted is invalid.<br/>
+b. The machine ask whether to cancel out or to reenter the amount. <br/>
+c. If the user reenters the amount, the above process is once again executed. <br/>
+
 
 
 `> 10. AF: Machine capacity`
