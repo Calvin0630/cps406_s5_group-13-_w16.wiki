@@ -7,22 +7,22 @@ Secondary user : ATM<br/>
 Trigger - the user selects the option to access their account with their phone. <br/>
 
 Flow of Events <br/>
-a. The user notice the machine, that they want to access their account with their phone. <br/>
-b. The machine process the signal from the user. <br/>
-c. The machines checks the ID of the user and bring back data from the data base. <br/>
-d. The machine send back a panel with some personal information on the panel. (retrieved by the database)<br/>
-e. The user is asked to put password in order to access the account. <br/>
+a. The user places their phone against the NFC reader of the ATM. <br/>
+b. The machine reads information from the user's phone. <br/>
+c. The machines checks the ID of the user and retrieves data from the data base. <br/>
+d. The machine displays basic personal information of the user on screen. (retrieved by the database)<br/>
+e. The user is prompted for their password in order to access the account. <br/>
 f. The machine checks the password and continues to process.  <br/>
 
 
 `> 2. AF: Incorrect information on NFC phone / Inactivity timeout`<br/>
 Primary User : ATM<br/>
-Secondary User : user <br/>
+Secondary User : User <br/>
 Trigger - invalid input of the user`s password. <br/>
 
 Flow of Events.<br/>
-a. The machine checks the password, compare it with the password in the database. <br/>
-b. The machine signals the incorrect signal. <br/>
+a. The machine compares the password with the password in the database. <br/>
+b. The machine identifies the input password as incorrect. <br/>
 c. The machine sends the user with a message telling that they have inputted an invalid password. <br/>
 d. The machine gives a choice whether to continue on or to exit. <br/>
 d. If the user chooses to continue the process above (after e) is repeated. <br/>
@@ -33,18 +33,18 @@ b.After the user have selected let the user input the card.<br/>
 
 
 `> 4. AF: Card read error (Such as card upside down or backwards)`<br/>
-a. Tell the user about the type of the error<br/>
-b.spit the Card out telling the operation was not successful and ask the user once more to input the card.<br/>
-
+a. The machine cannot successfully read the user's ATM card.<br/>
+b. The machine dispenses the user's card and displays a message on screen to try again.<br/>
+c. The display returns to the start screen<br />
 
 `> 5. User enters pin`<br/>
 Primary User : User<br/>
-Secondary User : The ATM machine that reacts to the user<br/>
+Secondary User : ATM<br/>
 Triggers - User wants to access the next step of their process, however there is security matter involved.<br/>
 
 Flow of Events<br/>
-a. The user is asked by the machine of a pin number that they have. <br/>
-b. The user inputs the number, the machine make the password appear as *.<br/>
+a. The user is prompted for their PIN number. <br/>
+b. As the user inputs the number, the machine masks each character as * on screen.<br/>
 c. The user presses the next button to go to the next step.<br/>
 
 
@@ -69,23 +69,25 @@ Triggers - the user press a button to get the money out of their account. <br/>
 
 Flow of Events<br/>
 a. The user presses a button to withdraw money. <br/>
-b. The machine ask the user for the amount. <br/>
-c. User inputs the amount of money they want. <br/>
-d. The machine checks for the amount and check if it`s a valid amount (eg. multiple of 2) <br/>
-e. The machine checks ahead if the users account have enough cash. <br/>
-f. The machine withdraws the money. <br/>
-g. The machine asks the user if they want a receipt or just to exit. <br/>
-h. The user chooses their option and continues. <br/>
+b. The machine displays all available accounts to withdraw money from. <br />
+c. The user selects an account.
+d. The machine displays preset withdraw amounts as well as a custom option. <br/>
+e. The user either selects a preset or custom and inputs the amount of money they want. <br/>
+f. The machine checks for the amount and whether it is a valid amount (eg. multiple of 10) <br/>
+g. The machine checks if the withdraw amount is greater than the account total and if not, continues. <br/>
+h. The machine withdraws the money. <br/>
+i. The machine asks the user if they want a receipt or to exit. <br/>
+j. The user chooses their option and the ATM either exits or prints a receipt then exits. <br/>
 
 `> 8. AF: Invalid amount (0 or > Balance), Over account limit``<br/>
 Primary user : ATM<br/>
-Secondary User : User who didn't input a valid amount.<br/>
+Secondary User : User<br/>
 Triggers - when the user inputs invalid amount of money, from the withdrawing process. <br/>
 
 Flow of Events<br/>
-a. The machine notice the user that the amount of money that they inputted is invalid.<br/>
+a. The machine finds that the total is not a multiple of 10 or that the withdraw amount is greater than the account total.<br/>
 b. The machine ask whether to cancel out or to reenter the amount. <br/>
-c. If the user reenters the amount, the above process is once again executed. <br/>
+c. If the user reenters the amount, return to 7. <br/>
 
 
 
@@ -94,26 +96,27 @@ c. If the user reenters the amount, the above process is once again executed. <b
 
 `> 11. User deposits cash`<br/>
 
-Primary user : user<br/>
+Primary user : User<br/>
 
 Secondary User : ATM <br/>
 
-Triggers - the user sends signal to the machine that they want to deposit money to their account. <br/>
+Triggers - the user selects the Deposit option. <br/>
 
 
 Flow of Events<br/>
 
-a. The user press a button where it lets the machine know, that the deposit sequence must begin. <br/>
-b. The machine send a panel to the user asking the method of their input. <br/>
-c. The user selects their option and the process continues. <br/>
-d. The machine send the corresponding panel to the user to continue. <br/>
-e. The machine ask for the money to be inputted to the retrieving box. <br/>
-f. The machine counts the money, and how much they have inputted. <br/>
-g. The machines ask for a confirmation regarding the amount of money, it have counted. <br/>
-h. The user confirms the amount. <br/>
-g. The machine increments the data that represent the amount of money the user have in the database. <br/>
-i. The machine informs the user and ask whether to exit or to do another operation. <br/>
-j. The user select their option and continues on. <br/>
+a. The user selects the option to deposit money. <br/>
+b. The machine displays the user's accounts and prompts the user to select which account to deposit into.<br />
+c. The machine send a panel to the user asking the method of their input. <br/>
+d. The user selects their option and the process continues. <br/>
+e. The machine displays the corresponding panel to the user. <br/>
+f. The machine ask for the money to be inputted to the retrieving box. <br/>
+g. The machine counts the money, and how much they have inputted. <br/>
+h. The machines ask for a confirmation regarding the amount of money. <br/>
+i. The user confirms the amount. <br/>
+j. The machine adds the amount to the user's account. <br/>
+k. The machine informs the user and ask whether to exit or to do another operation. <br/>
+l. The user select their option and continues on. <br/>
 
 `> 12. User deposits cheque`
 
@@ -123,12 +126,12 @@ j. The user select their option and continues on. <br/>
 
 
 `> 14. Check Balance`<br/>
-Primary User : user<br/>
+Primary User : User<br/>
 Secondary user : ATM<br/>
-Trigger - the user lets the machine know that the check balance process must be activated by pressing a button.<br/> 
+Trigger - the user selects the Check Balance option.<br/> 
 
 Flow of Events <br/>
-a. The user lets the machine know to begin the process of check balance. <br/>
+a. The user selects the Check Balance option. <br/>
 b. The machine starts to search for the users matching ID in the database. <br/>
 d. The machine brings back the corresponding amount of money from the database (which have the matching ID)<br/>
 e. The machine send the user a panel with all of the information and displays it. <br/>
