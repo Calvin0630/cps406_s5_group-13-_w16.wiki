@@ -5,8 +5,10 @@
    1.1 User press a button asking to let the machine know that they want to access with a phone<br/>
    1.2 The machine ask the user for security.<br/>
 
-`> 2. AF: Incorrect information on NFC phone / Inactivity timeout`
-
+`> 2. AF: Incorrect information on NFC phone / Inactivity timeout`<br/>
+     a.Ask the user once more of the correct information<br/>
+     b.Ask the user if they want to cancel the operation and go back to home.<br/>
+     c.Tell the user before the time being out that there is about 10 seconds left on the session. <br/>
 
 `> 3. User accessing with card`
 
