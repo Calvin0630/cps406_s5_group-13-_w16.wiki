@@ -71,8 +71,8 @@ Flow of Events<br/>
 a. The user presses a button to withdraw money. <br/>
 b. The machine ask the user for the amount. <br/>
 c. User inputs the amount of money they want. <br/>
-d. The machine checks for the amount and check if it`s a valid amount (eg. multiple of 2)<br/>
-e. The machine checks ahead if the user`s account have enough cash. <br/>
+d. The machine checks for the amount and check if it`s a valid amount (eg. multiple of 2) <br/>
+e. The machine checks ahead if the users account have enough cash. <br/>
 f. The machine withdraws the money. <br/>
 g. The machine asks the user if they want a receipt or just to exit. <br/>
 h. The user chooses their option and continues. <br/>
