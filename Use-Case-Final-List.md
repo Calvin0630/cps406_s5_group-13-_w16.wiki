@@ -23,6 +23,7 @@ Failure Postcondition(s) [a.k.a. the Minimal Guarantee] :User cannot access the 
 Extension Points:None<br/>
 
 `> 2. AF: Incorrect information on NFC phone / Inactivity timeout`<br/>
+Brief Description : This User Case describes the Incorrect Information process<br/>
 Primary User : ATM<br/>
 Secondary User : User <br/>
 Trigger - invalid input of the user`s password. <br/>
