@@ -2,7 +2,7 @@
 
 
 `> 1. User accessing with phone.   `<br/>
-Brief Description : User wants to access their account through phone.
+Brief Description : User wants to access their account through phone.<br/>
 Primary user : User<br/>
 Secondary user : ATM<br/>
 Trigger - the user selects the option to access their account with their phone. <br/>
@@ -15,6 +15,12 @@ d. The machine displays basic personal information of the user on screen. (retri
 e. The user is prompted for their password in order to access the account. <br/>
 f. The machine checks the password and continues to process.  <br/>
 
+Postconditions: User must have a phone and the ATM can't be in a busy state where it cannot process the signal from the user. <br/>
+Success Postcondition(s) [a.k.a. the Success Guarantee]: User is granted permission to access their account through phone. <br/>
+
+Failure Postcondition(s) [a.k.a. the Minimal Guarantee] :User cannot access the account by phone<br/>
+
+Extension Points:None<br/>
 
 `> 2. AF: Incorrect information on NFC phone / Inactivity timeout`<br/>
 Primary User : ATM<br/>
@@ -29,8 +35,21 @@ d. The machine gives a choice whether to continue on or to exit. <br/>
 d. If the user chooses to continue the process above (after e) is repeated. <br/>
 
 `> 3. User accessing with card`<br/>
+Brief Description : User wants to access their account through card.<br/>
+Primary User : User 
+Secondary User : ATM 
+Trigger : User sends a signal to the ATM indicating that he wants to access his account through card <br/>
+
+Flow of events <br/>
 a.Ask the user for the input method.<br/>
 b.After the user have selected let the user input the card.<br/>
+
+Special Requirements: none <br/>
+Preconditions : User must have the card ready, ATM must not be busy and be ready to process the signal from the user <br/>
+Postconditions <br/>
+Success Postcondition(s) [a.k.a. the Success Guarantee] : the user is granted access to their account by card.<br/> 
+Failure Postcondition(s) [a.k.a. the Minimal Guarantee] : the user cannot access their account by card. <br/>
+Extension Points: none<br/>
 
 
 `> 4. AF: Card read error (Such as card upside down or backwards)`<br/>
