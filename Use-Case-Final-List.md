@@ -135,21 +135,51 @@ h. The machine withdraws the money. <br/>
 i. The machine asks the user if they want a receipt or to exit. <br/>
 j. The user chooses their option and the ATM either exits or prints a receipt then exits. <br/>
 
-`> 8. AF: Invalid amount (0 or > Balance), Over account limit``<br/>
-Brief Description : This User case describes 
-Primary user : ATM<br/>
-Secondary User : User<br/>
+Special Requirements: none <br/>
+Preconditions : User has accessed their account through NFC or card and PIN login procedure. <br/>
+Postconditions <br/>
+Success Postcondition(s) [a.k.a. the Success Guarantee] : the user withdraws a valid amount of money.<br/> 
+Failure Postcondition(s) [a.k.a. the Minimal Guarantee] : the user cannot withdraw any money. <br/>
+Extension Points: 
+8. The withdrawal amount entered is invalid.<br/>
+9. The ATM has no more money to dispense.<br />
+
+`> 8. AF: Invalid amount (0 or > Balance)``<br/>
+Brief Description : This User case describes the process where the user enters an invalid withdrawal amount.
+Primary user : User<br/>
+Secondary User : ATM<br/>
 Triggers - when the user inputs invalid amount of money, from the withdrawing process. <br/>
 
 Flow of Events<br/>
-a. The machine finds that the total is not a multiple of 10 or that the withdraw amount is greater than the account total.<br/>
-b. The machine ask whether to cancel out or to reenter the amount. <br/>
-c. If the user reenters the amount, return to 7. <br/>
+a. The machine finds the withdraw amount is either not divisible by ten, greater than the account total, or greater than the maximum withdraw amount per day.<br/>
+b. The machine displays a message to the user and provides a retry and exit option. <br/>
+c. If the user chooses retry, return to 7, otherwise exit. <br/>
 
-
+Special Requirements: none <br/>
+Preconditions : User has accessed their account through NFC or card and PIN login procedure. <br/>
+Postconditions <br/>
+Success Postcondition(s) [a.k.a. the Success Guarantee] : the user withdraws a valid amount of money.<br/> 
+Failure Postcondition(s) [a.k.a. the Minimal Guarantee] : the user cannot withdraw any money. <br/>
+Extension Points: none<br/>
 
 `> 9. AF: Machine capacity`
-Brief Description : This User case describes 
+Brief Description : This use case describes the situation where the ATM has no money remaining.
+Primary user : ATM<br/>
+Secondary User : User<br/>
+Triggers - when the ATM detects that it has depleted its cash reserve. <br/>
+
+Flow of Events<br/>
+a. The User has logged into the machine through NFC or card and pin login.<br/>
+b. The machine checks its money reserve and finds it has no bills remaining.<br />
+c. The machine displays a message on screen that the user will not be able to withdraw any money. <br />
+d. The machine displays the primary option screen to the user<br />
+
+Special Requirements: The money inside the ATM has been depleted and a user has logged in. <br/>
+Preconditions : User has accessed their account through NFC or card and PIN login procedure. <br/>
+Postconditions <br/>
+Success Postcondition(s) [a.k.a. the Success Guarantee] : the user completes any operations besides withdrawal.<br/> 
+Failure Postcondition(s) [a.k.a. the Minimal Guarantee] : the user attempts to withdraw money. <br/>
+Extension Points: none<br/>
 
 `> 10. User deposits cash`<br/>
 Brief Description : This User case describes 
