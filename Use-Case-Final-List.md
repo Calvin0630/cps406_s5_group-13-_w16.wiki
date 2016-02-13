@@ -148,10 +148,10 @@ c. If the user reenters the amount, return to 7. <br/>
 
 
 
-`> 10. AF: Machine capacity`
+`> 9. AF: Machine capacity`
 Brief Description : This User case describes 
 
-`> 11. User deposits cash`<br/>
+`> 10. User deposits cash`<br/>
 Brief Description : This User case describes 
 Primary user : User<br/>
 
@@ -175,14 +175,14 @@ j. The machine adds the amount to the user's account. <br/>
 k. The machine informs the user and ask whether to exit or to do another operation. <br/>
 l. The user select their option and continues on. <br/>
 
-`> 12. User deposits cheque`
+`> 11. User deposits cheque`
 Brief Description : This User case describes 
 
-`> 13. AF: Invalid amount (0 or > Max ATM deposit)`<br/>
+`> 12. AF: Invalid amount (0 or > Max ATM deposit)`<br/>
 Brief Description : This User case describes 
 
 
-`> 14. Check Balance`<br/>
+`> 13. Check Balance`<br/>
 Brief Description : This User case describes 
 Primary User : User<br/>
 Secondary user : ATM<br/>
@@ -197,19 +197,37 @@ f. The machine also give the user choice to whether exit of execute another proc
 h. The user checks the amount, and select one of the option to continue. <br/>
 
 
-`> 15. Change PIN`
+`> 14. Change PIN`
 Brief Description : This User case describes 
 
-`> 16. Select Account: Allows user to select which account to draw from, chequeing savings etc.`
+`> 15. Select Account: Allows user to select which account to draw from, chequeing savings etc.`
 Brief Description : This User case describes 
 
-`> 17. Print Receipt: Prints information about user's withdrawal. Includes current balance as well as amount withdrawn.`
+`> 16. Print Receipt: Prints information about user's withdrawal. Includes current balance as well as amount withdrawn.`
 Brief Description : This User case describes 
 
-`> 18. Transfer Money between accounts`
-Brief Description : This User case describes 
+`> 17. Transfer Money between accounts`
+Brief Description : This User case describes <br/> 
+Primary User : User <br/>
+Secondary User : ATM <br/>
+Triggers : In the main frame the user selects the option to send money to another account. <br/>
 
-`> 19. Change Display Language`<br/>
+Flow of Events<br/>
+a. The user selects the option to send money to another account. <br/>
+b. The machine gets that information and process it, returns a corresponding panel to the main frame.<br/>
+c. The user inputs the account number of which they want to send the money to. <br/>
+d. The machine check if that account exist and returns the next panel.<br/>
+e. The user inputs the amount of money they want to send <br/>
+f. The machine checks if there are enough amount of money in the users account if there are no error, then subtract the amount of money from the users account and add that amount to the given account.<br/>
+g. The machine sends a success message back to the main frame<br/>
+Special Requirements : none <br/>
+Preconditions : The user must have enough money to send and the account must exist.<br/>
+
+Postconditions 
+Successful Post conditions : The user is presented with a message telling them that the money was succesfully sent.<br/>
+Failure Post conditions : The user is not presented with the message and the transfer fails.<br/> 
+
+`> 18. Change Display Language`<br/>
 Brief Description : This User case describes the change display language process, and it is called from the main frame when the user presses the corresponding button. <br/>
 
 Primary user : User <br/>
@@ -231,7 +249,7 @@ Successful Postconditions : The user is presented with the operating system with
 Failure Postconditions : The user is not presented with the operating system of their choice and the ATM makes no progress.<br/> 
 
 Extension Points : none <br/>
-`> 20. Credit Card/Insurance/Electronic Bill Payment`<br/>
+`> 19. Credit Card/Insurance/Electronic Bill Payment`<br/>
 Brief Description : This User case describes the general payment process. This use case is called from the ATM machine when the user chooses the correct responding button. <br/>
 Primary Actors : User <br/>
 Secondary Actor : ATM <br/>
