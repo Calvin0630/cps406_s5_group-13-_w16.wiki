@@ -208,11 +208,8 @@ l. The user select their option and continues on. <br/>
 `> 11. User deposits cheque`
 Brief Description : This User case describes 
 
-`> 12. AF: Invalid amount (0 or > Max ATM deposit)`<br/>
-Brief Description : This User case describes 
 
-
-`> 13. Check Balance`<br/>
+`> 12. Check Balance`<br/>
 Brief Description : This User case describes 
 Primary User : User<br/>
 Secondary user : ATM<br/>
@@ -227,7 +224,7 @@ f. The machine also give the user choice to whether exit of execute another proc
 h. The user checks the amount, and select one of the option to continue. <br/>
 
 
-`> 14. Change PIN`
+`> 13. Change PIN`
 Brief Description : This User case describes 
 
 Secondary users: the machine
@@ -245,7 +242,7 @@ Flow of events:
 	g. the machine updates the database.
 
 
-`> 15. Select Account: Allows user to select which account to draw from, chequeing savings etc.`
+`> 14. Select Account: Allows user to select which account to draw from, chequeing savings etc.`
 Brief Description : This User case describes 
 
 Secondary users: the machine.
@@ -256,7 +253,7 @@ Flow of events:
 	a. the user is shown a list of accounts associated with their card.
 	b. once the user selects the account they are given the option to withdraw or deposit money.
 `
-> 16. Print Receipt: Prints information about user's withdrawal. Includes current balance as well as amount withdrawn.
+> 15. Print Receipt: Prints information about user's withdrawal. Includes current balance as well as amount withdrawn.
 
 Secondary users: the machine
 
@@ -271,7 +268,7 @@ Flow of events:
 `
 Brief Description : This User case describes 
 
-`> 17. Transfer Money between accounts`
+`> 16. Transfer Money between accounts`
 Brief Description : This User case describes <br/> 
 Primary User : User <br/>
 Secondary User : ATM <br/>
@@ -292,7 +289,7 @@ Postconditions
 Successful Post conditions : The user is presented with a message telling them that the money was succesfully sent.<br/>
 Failure Post conditions : The user is not presented with the message and the transfer fails.<br/> 
 
-`> 18. Change Display Language`<br/>
+`> 17. Change Display Language`<br/>
 Brief Description : This User case describes the change display language process, and it is called from the main frame when the user presses the corresponding button. <br/>
 
 Primary user : User <br/>
@@ -314,7 +311,7 @@ Successful Postconditions : The user is presented with the operating system with
 Failure Postconditions : The user is not presented with the operating system of their choice and the ATM makes no progress.<br/> 
 
 Extension Points : none <br/>
-`> 19. Credit Card/Insurance/Electronic Bill Payment`<br/>
+`> 18. Credit Card/Insurance/Electronic Bill Payment`<br/>
 Brief Description : This User case describes the general payment process. This use case is called from the ATM machine when the user chooses the correct responding button. <br/>
 Primary Actors : User <br/>
 Secondary Actor : ATM <br/>
