@@ -84,7 +84,7 @@ Preconditions : the user must have inputted a wrong PIN number and the ATM machi
 
 Postconditions<br/>
 
-Success Postcondition(s) [a.k.a. the Success Guarantee]:The user is succesfully asked from the ATM machine whether if they want to exit or try inputting the card or to input the correct PIN number <br/>
+Success Postcondition(s) [a.k.a. the Success Guarantee]:The user is successfully asked from the ATM machine whether if they want to exit or try inputting the card or to input the correct PIN number <br/>
 
 Failure Postcondition(s) [a.k.a. the Minimal Guarantee] : The user is not asked whether to exit or to try it again, because the ATM machine was not successful with processing the error signal. <br/>
 
