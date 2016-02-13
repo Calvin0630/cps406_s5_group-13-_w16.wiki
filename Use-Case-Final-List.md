@@ -200,10 +200,45 @@ h. The user checks the amount, and select one of the option to continue. <br/>
 `> 14. Change PIN`
 Brief Description : This User case describes 
 
+Secondary users: the machine
+
+triggers: the user decides to change their pin.
+
+Flow of events:
+
+	a. the user selects the options menu from the main screen.
+	b. the user selects change pin from the list of options
+	c. the user is prompted to enter their current pin
+	d. the user must enter their new pin.
+	e. the user is prompted to re enter their pin
+	f. the user is then shown a confirmation screen with an option to go back to the main menu
+	g. the machine updates the database.
+
+
 `> 15. Select Account: Allows user to select which account to draw from, chequeing savings etc.`
 Brief Description : This User case describes 
 
-`> 16. Print Receipt: Prints information about user's withdrawal. Includes current balance as well as amount withdrawn.`
+Secondary users: the machine.
+
+triggers: the user selects the option to switch between their accounts.
+
+Flow of events:
+	a. the user is shown a list of accounts associated with their card.
+	b. once the user selects the account they are given the option to withdraw or deposit money.
+`
+> 16. Print Receipt: Prints information about user's withdrawal. Includes current balance as well as amount withdrawn.
+
+Secondary users: the machine
+
+triggers: the user selects the option to print a reciept
+
+Flow of events:
+
+	a. the machine creates a formatted string that includes all of the relevent information (ie. date, withdrawal amount, current balance)
+	b. the machine sends the string to printer.
+	c. the receipt is printed.
+	d. the user is logged out of the system.
+`
 Brief Description : This User case describes 
 
 `> 17. Transfer Money between accounts`
