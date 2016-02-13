@@ -91,6 +91,7 @@ Failure Postcondition(s) [a.k.a. the Minimal Guarantee] : The user is not asked 
 Extension points : none <br/>
 
 `> 5. User enters pin`<br/>
+Brief Description : This User case describes 
 Primary User : User<br/>
 Secondary User : ATM<br/>
 Triggers - User wants to access the next step of their process, however there is security matter involved.<br/>
@@ -102,6 +103,7 @@ c. The user presses the next button to go to the next step.<br/>
 
 
 `> 6. AF: Incorrect PIN / Inactivity Timeout`<br/>
+Brief Description : This User case describes 
 Primary User : ATM<br/>
 Secondary User : the user who inputted the wrong pin/ user who waited too long. <br/>
 Triggers - the user either inputted a wrong pin number or they waited too long, so the system have terminated. <br/>
@@ -116,6 +118,7 @@ b. The machine give a choice to the user either to start again or to exit.<br/>
 c. The user chooses any option to proceed. <br/>
 
 `> 7. User withdrawing money`<br/>
+Brief Description : This User case describes 
 Primary User : User<br/>
 Secondary User : ATM<br/>
 Triggers - the user press a button to get the money out of their account. <br/>
@@ -133,6 +136,7 @@ i. The machine asks the user if they want a receipt or to exit. <br/>
 j. The user chooses their option and the ATM either exits or prints a receipt then exits. <br/>
 
 `> 8. AF: Invalid amount (0 or > Balance), Over account limit``<br/>
+Brief Description : This User case describes 
 Primary user : ATM<br/>
 Secondary User : User<br/>
 Triggers - when the user inputs invalid amount of money, from the withdrawing process. <br/>
@@ -145,10 +149,10 @@ c. If the user reenters the amount, return to 7. <br/>
 
 
 `> 10. AF: Machine capacity`
-
+Brief Description : This User case describes 
 
 `> 11. User deposits cash`<br/>
-
+Brief Description : This User case describes 
 Primary user : User<br/>
 
 Secondary User : ATM <br/>
@@ -172,13 +176,14 @@ k. The machine informs the user and ask whether to exit or to do another operati
 l. The user select their option and continues on. <br/>
 
 `> 12. User deposits cheque`
-
+Brief Description : This User case describes 
 
 `> 13. AF: Invalid amount (0 or > Max ATM deposit)`<br/>
-
+Brief Description : This User case describes 
 
 
 `> 14. Check Balance`<br/>
+Brief Description : This User case describes 
 Primary User : User<br/>
 Secondary user : ATM<br/>
 Trigger - the user selects the Check Balance option.<br/> 
@@ -193,18 +198,19 @@ h. The user checks the amount, and select one of the option to continue. <br/>
 
 
 `> 15. Change PIN`
-
+Brief Description : This User case describes 
 
 `> 16. Select Account: Allows user to select which account to draw from, chequeing savings etc.`
-
+Brief Description : This User case describes 
 
 `> 17. Print Receipt: Prints information about user's withdrawal. Includes current balance as well as amount withdrawn.`
-
+Brief Description : This User case describes 
 
 `> 18. Transfer Money between accounts`
-
+Brief Description : This User case describes 
 
 `> 19. Change Display Language`
-
+Brief Description : This User case describes 
 
 `> 20. Credit Card/Insurance/Electronic Bill Payment`
+Brief Description : This User case describes 
