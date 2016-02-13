@@ -2,6 +2,7 @@
 
 
 `> 1. User accessing with phone.   `<br/>
+Brief Description : User wants to access their account through phone.
 Primary user : User<br/>
 Secondary user : ATM<br/>
 Trigger - the user selects the option to access their account with their phone. <br/>
@@ -155,5 +156,4 @@ h. The user checks the amount, and select one of the option to continue. <br/>
 
 
 `> 20. Credit Card/Insurance/Electronic Bill Payment`
-
 
