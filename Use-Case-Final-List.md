@@ -209,8 +209,49 @@ Brief Description : This User case describes
 `> 18. Transfer Money between accounts`
 Brief Description : This User case describes 
 
-`> 19. Change Display Language`
-Brief Description : This User case describes 
+`> 19. Change Display Language`<br/>
+Brief Description : This User case describes the change display language process, and it is called from the main frame when the user presses the corresponding button. <br/>
 
-`> 20. Credit Card/Insurance/Electronic Bill Payment`
-Brief Description : This User case describes 
+Primary user : User <br/>
+Secondary User : ATM <br/>
+Triggers :in the main frame user chooses the correct button to change the language display option and that signal is successfully processed to the ATM machine. <br/> 
+
+Flow of Events <br/>
+a. From the main frame the user selects the option to change the language.<br/>
+b. The machine receives the signal and returns the corresponding panel back to the main frame.<br/>
+c. The user selects the language of their choice and returns the signal back to the user.<br/> 
+d. The machine receives the signal and find the corresponding data that are represented by the language of the users choice from the database. <br/>
+f. The user is presented a new main frame with the language of their choice.<br/>
+
+Special Requirements : none <br/>
+Preconditions : the user must have a preference for a language, and the machine cannot be in a busy state in order to process the signal.<br/>
+
+Postconditions 
+Successful Postconditions : The user is presented with the operating system with the language of their choice.<br/>
+Failure Postconditions : The user is not presented with the operating system of their choice and the ATM makes no progress.<br/> 
+
+Extension Points : none <br/>
+`> 20. Credit Card/Insurance/Electronic Bill Payment`<br/>
+Brief Description : This User case describes the general payment process. This use case is called from the ATM machine when the user chooses the correct responding button. <br/>
+Primary Actors : User <br/>
+Secondary Actor : ATM <br/>
+Trigger : User selects an option to pay a certain bill by the ATM and not physically. <br/>
+Flow of Events 
+a. The User selects the option to pay bill from the main screen <br/>
+b. The machine gives a list of choice, of what kins of bill that they can pay.<br/> 
+c. The user selects on of the options from the list. <br/>
+d. The machine process that signal and returns a corresponding panel to the main frame.<br/>
+e. The user is asked to put in a amount they they want to pay and to press OK after. 
+f. The machine gets the OK signal and process the information, such as if the user have the right amount of money in their account <br/>
+g. If no error the machine successfully transfers the money to the other account, and prints out the done panel to the main frame. <br/>
+
+Special Requirements : none <br/>
+
+Preconditions : There must be an account where the user can send money to. <br/>
+
+Postconditions
+
+Success Postconditions : The user succesfully transfer the amount of money to the account they wanted. <br/>
+Failure Postconditions : The user was not able to send the money to the other account, because there was an error with one of the processing procedure<br/>
+
+Extension Points : none<br/> 
