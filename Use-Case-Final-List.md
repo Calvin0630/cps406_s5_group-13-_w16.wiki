@@ -35,6 +35,18 @@ c. The machine sends the user with a message telling that they have inputted an 
 d. The machine gives a choice whether to continue on or to exit. <br/>
 d. If the user chooses to continue the process above (after e) is repeated. <br/>
 
+Special Requirements : none<br/>
+Preconditions: the user must input a wrong Password from his phone, also the ATM machine have successfully compare the two passwords. One from the database and the other from the user. <br/>
+Postconditions<br/>
+
+Success Postcondition(s) [a.k.a. the Success Guarantee]: the user is successfully as whether if they want to exit or to retry entering the password.<br/>
+
+Failure Postcondition(s) [a.k.a. the Minimal Guarantee]: the user is not asked whether if they want to exit or to retry. And the ATM machine does not make any progress<br/> 
+
+Extension Points: none <br/> 
+
+
+
 `> 3. User accessing with card`<br/>
 Brief Description : User wants to access their account through card.<br/>
 Primary User : User 
@@ -53,10 +65,30 @@ Failure Postcondition(s) [a.k.a. the Minimal Guarantee] : the user cannot access
 Extension Points: none<br/>
 
 
+
+
+
+
 `> 4. AF: Card read error (Such as card upside down or backwards)`<br/>
+Brief Description : This User Case describes the Card Read Error process and it is called from the card reading process when there is an error. <br/>
+Primary User : ATM <br/>
+Secondary User : User<br/>
+Triggers : User inputs the card in wrong direction or input the incorrect PIN number <br/> 
 a. The machine cannot successfully read the user's ATM card.<br/>
 b. The machine dispenses the user's card and displays a message on screen to try again.<br/>
 c. The display returns to the start screen<br />
+
+Special Requierments : none <br/>
+
+Preconditions : the user must have inputted a wrong PIN number and the ATM machine must not be busy, in order to process the error <br/>
+
+Postconditions<br/>
+
+Success Postcondition(s) [a.k.a. the Success Guarantee]:The user is succesfully asked from the ATM machine whether if they want to exit or try inputting the card or to input the correct PIN number <br/>
+
+Failure Postcondition(s) [a.k.a. the Minimal Guarantee] : The user is not asked whether to exit or to try it again, because the ATM machine was not successful with processing the error signal. <br/>
+
+Extension points : none <br/>
 
 `> 5. User enters pin`<br/>
 Primary User : User<br/>
@@ -176,4 +208,3 @@ h. The user checks the amount, and select one of the option to continue. <br/>
 
 
 `> 20. Credit Card/Insurance/Electronic Bill Payment`
-
