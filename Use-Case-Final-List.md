@@ -259,12 +259,16 @@ Brief Description : This User case describes the situation where they get the op
 Primary User : User<br/>
 Secondary users: the machine.<br/>
 
+
 triggers: the user selects the option to switch between their accounts.<br/>
 
+
 Flow of events:<br/>
-	a. the user is shown a list of accounts associated with their card.<br/>
-	b. once the user selects the account they are given the option to withdraw or deposit money.<br/>
-`
+a. the user is shown a list of accounts associated with their card.<br/>
+b. once the user selects the account they are given the option to withdraw or deposit money.<br/>
+
+
+
 > 15. Print Receipt: Prints information about user's withdrawal. Includes current balance as well as amount withdrawn.<br/>
 
 Secondary users: the machine<br/>
