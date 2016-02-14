@@ -269,7 +269,10 @@ b. once the user selects the account they are given the option to withdraw or de
 
 
 
-15. Print Receipt: Prints information about user's withdrawal. Includes current balance as well as amount withdrawn.<br/>
+'>15. Print Receipt: Prints information about user's withdrawal. Includes current balance as well as amount withdrawn.<br/>
+
+
+
 Brief Description : This User case describes the situation where the machine prints out a information regarding the users balance.<br/>
 Primary User : User <br/>
 Secondary users: the machine<br/>
