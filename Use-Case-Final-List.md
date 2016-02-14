@@ -147,9 +147,8 @@ Preconditions : User has accessed their account through NFC or card and PIN logi
 Postconditions <br/>
 Success Postcondition(s) [a.k.a. the Success Guarantee] : the user withdraws a valid amount of money.<br/> 
 Failure Postcondition(s) [a.k.a. the Minimal Guarantee] : the user cannot withdraw any money. <br/>
-Extension Points: 
-8. The withdrawal amount entered is invalid.<br/>
-9. The ATM has no more money to dispense.<br />
+Extension Points: none <br/>
+
 
 `> 8. AF: Invalid amount (0 or > Balance)``<br/>
 Brief Description : This User case describes the process where the user enters an invalid withdrawal amount.
