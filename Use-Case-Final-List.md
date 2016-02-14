@@ -102,6 +102,12 @@ a. The user is prompted for their PIN number. <br/>
 b. As the user inputs the number, the machine masks each character as * on screen.<br/>
 c. The user presses the next button to go to the next step.<br/>
 
+Postconditions: User must have a phone and the ATM can't be in a busy state where it cannot process the signal from the user and the user must have the card present. <br/>
+Success Postcondition(s) [a.k.a. the Success Guarantee]: User is granted permission to access their account through card. <br/>
+
+Failure Postcondition(s) [a.k.a. the Minimal Guarantee] :User cannot access the account by card<br/>
+
+Extension Points:None<br/>
 
 `> 6. AF: Incorrect PIN / Inactivity Timeout`<br/>
 Brief Description : This User case describes 
