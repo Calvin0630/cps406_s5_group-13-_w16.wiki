@@ -223,7 +223,7 @@ Successful post-condition: Amount is deposited into account.<br/>
 Unsuccessful post-condition: Cheque is returned with error message on screen, prompting user to try again.<br/>
 
 `> 12. Check Balance`<br/>
-Brief Description : This User case describes <br/>
+Brief Description : This User case describes the situation where user wants to check the balance of their account<br/>
 Primary User : User<br/>
 Secondary user : ATM<br/>
 Trigger - the user selects the Check Balance option.<br/> 
@@ -238,25 +238,24 @@ h. The user checks the amount, and select one of the option to continue. <br/>
 
 
 `> 13. Change PIN`<br/>
-Brief Description : This User case describes <br/>
+Brief Description : This User case describes the situation where the user wants to change the PIN number <br/>
 
 Secondary users: the machine<br/>
 
 triggers: the user decides to change their pin.<br/>
 
 Flow of events:<br/>
-
-	a. the user selects the options menu from the main screen.
-	b. the user selects change pin from the list of options<br/>
-	c. the user is prompted to enter their current pin<br/>
-	d. the user must enter their new pin.<br/>
-	e. the user is prompted to re enter their pin<br/>
-	f. the user is then shown a confirmation screen with an option to go back to the main menu<br/>
-	g. the machine updates the database.<br/>
+a. the user selects the options menu from the main screen.<br/>
+b. the user selects change pin from the list of options<br/>
+c. the user is prompted to enter their current pin<br/>
+d. the user must enter their new pin.<br/>
+e. the user is prompted to re enter their pin<br/>
+f. the user is then shown a confirmation screen with an option to go back to the main menu<br/>
+g. the machine updates the database.<br/>
 
 
 `> 14. Select Account: Allows user to select which account to draw from, chequeing savings etc.`<br/>
-Brief Description : This User case describes <br/>
+Brief Description : This User case describes the situation where they get the option to choose between accounts<br/>
 Primary User : User<br/>
 Secondary users: the machine.<br/>
 
