@@ -269,20 +269,21 @@ b. once the user selects the account they are given the option to withdraw or de
 
 
 
-> 15. Print Receipt: Prints information about user's withdrawal. Includes current balance as well as amount withdrawn.<br/>
-
+15. Print Receipt: Prints information about user's withdrawal. Includes current balance as well as amount withdrawn.<br/>
+Brief Description : This User case describes the situation where the machine prints out a information regarding the users balance.<br/>
+Primary User : User <br/>
 Secondary users: the machine<br/>
 
 triggers: the user selects the option to print a receipt<br/>
 
 Flow of events:<br/>
 
-	a. the machine creates a formatted string that includes all of the relevant information (ie. date, withdrawal amount, current balance)<br/>
-	b. the machine sends the string to printer.<br/>
-	c. the receipt is printed.<br/>
-	d. the user is logged out of the system.<br/>
-`
-Brief Description : This User case describes <br/>
+a. the machine creates a formatted string that includes all of the relevant information (ie. date, withdrawal amount, current balance)<br/>
+b. the machine sends the string to printer.<br/>
+c. the receipt is printed.<br/>
+d. the user is logged out of the system.<br/>
+
+
 
 `> 16. Transfer Money between accounts`<br/>
 Brief Description : This User case describes <br/> 
