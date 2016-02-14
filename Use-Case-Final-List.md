@@ -205,9 +205,22 @@ j. The machine adds the amount to the user's account. <br/>
 k. The machine informs the user and ask whether to exit or to do another operation. <br/>
 l. The user select their option and continues on. <br/>
 
-`> 11. User deposits cheque`
-Brief Description : This User case describes 
-
+`> 11. User deposits cheque`<br/>
+Brief Description : The operation of the ATM system in the case of user depositing by cheque.<br/>
+Primary Actor: User<br/>
+Secondary Actor: ATM System<br/>
+Trigger: User has selected to deposit a cheque.<br/>
+Pre-conditions: User has passed verification phase and while in deposit menu, has selected method of cheque.<br/>
+Flow of events:<br/>
+a.  User has selected to deposit by cheque.<br/>
+b.  System prepares for insertion of cheque.<br/>
+c.  System takes in cheque.<br/>
+d.  Using interior hardware (camera) and recognition software, gets amount represented by cheque.<br/>
+    May have error.<br/>
+e.  Confirms with user amount on cheque.<br/>
+    Either correct, or error.<br/>
+Successful post-condition: Amount is deposited into account.<br/>
+Unsuccessful post-condition: Cheque is returned with error message on screen, prompting user to try again.<br/>
 
 `> 12. Check Balance`<br/>
 Brief Description : This User case describes 
