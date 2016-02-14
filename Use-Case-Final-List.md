@@ -54,8 +54,9 @@ Secondary User : ATM
 Trigger : User sends a signal to the ATM indicating that he wants to access his account through card <br/>
 
 Flow of events <br/>
-a.Ask the user for the input method.<br/>
-b.After the user have selected let the user input the card.<br/>
+a.The user selects the option, to access their account though card. <br/>
+b. The machine process the signal the returns the corresponding panel to the main frame.<br/>
+c. The user is asked to input the password of there account. <br/>
 
 Special Requirements: none <br/>
 Preconditions : User must have the card ready, ATM must not be busy and be ready to process the signal from the user <br/>
