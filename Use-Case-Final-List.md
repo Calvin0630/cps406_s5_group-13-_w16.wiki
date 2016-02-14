@@ -147,8 +147,9 @@ Preconditions : User has accessed their account through NFC or card and PIN logi
 Postconditions <br/>
 Success Postcondition(s) [a.k.a. the Success Guarantee] : the user withdraws a valid amount of money.<br/> 
 Failure Postcondition(s) [a.k.a. the Minimal Guarantee] : the user cannot withdraw any money. <br/>
-Extension Points: none <br/>
-
+Extension Points: 
+8. The withdrawal amount entered is invalid.<br/>
+9. The ATM has no more money to dispense.<br />
 
 `> 8. AF: Invalid amount (0 or > Balance)``<br/>
 Brief Description : This User case describes the process where the user enters an invalid withdrawal amount.
@@ -306,7 +307,7 @@ b. The machine gets that information and process it, returns a corresponding pan
 c. The user inputs the account number of which they want to send the money to. <br/>
 d. The machine check if that account exist and returns the next panel.<br/>
 e. The user inputs the amount of money they want to send <br/>
-f. The machine checks if there is enough money in the user's account if there are no errors, then subtract the amount of money from the user's account and add that amount to the given account.<br/>
+f. The machine checks if there are enough amount of money in the users account if there are no error, then subtract the amount of money from the users account and add that amount to the given account.<br/>
 g. The machine sends a success message back to the main frame<br/>
 Special Requirements : none <br/>
 Preconditions : The user must have enough money to send and the account must exist.<br/>
