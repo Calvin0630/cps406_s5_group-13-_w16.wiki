@@ -250,6 +250,12 @@ Success Postcondition(s) [a.k.a. the Success Guarantee] : Amount is deposited in
 Failure Postcondition(s) [a.k.a. the Minimal Guarantee] :Cheque is returned with error message on screen, prompting user to try again.<br/>
 Extension Points: none. <br/>
 
+Special Requirements : The user has cash to deposit into account <br/>
+Preconditions: The user has selected the “Deposit Cash”<br/>
+Postconditions<br/>
+Success Postcondition(s) [a.k.a. the Success Guarantee]: The ATM has successfully collected the correct amount of cash set by the User and has then updated the User's selected account by the correct amount.<br/>
+Failure Postcondition(s) [a.k.a. the Minimal Guarantee]: The ATM was unable to get a specified amount and times out. User's bank account is not updated by any amount and any cash provided is returned to the user.<br/> 
+Extension Points: none <br/>
 
 `> 11. Check Balance`<br/>
 Brief Description : This User case describes the situation where user wants to check the balance of their account<br/>
@@ -272,6 +278,14 @@ Postconditions <br/>
 Success Postcondition(s) [a.k.a. the Success Guarantee] : User successfully check their account.<br/>
 Failure Postcondition(s) [a.k.a. the Minimal Guarantee] : User is not successful at checking their account and taken back to the main screen.<br/>
 Extension Points: none. <br/>
+
+Special Requirements : The user has a cheque  to deposit into account <br/>
+Preconditions: The user has selected the “Deposit Cheque” option<br/>
+Postconditions<br/>
+Success Postcondition(s) [a.k.a. the Success Guarantee]: The ATM has successfully scanned the correct amount indicated on the cheque and confirmed by User. The ATM has then updated the User's selected account by the correct amount.<br/>
+
+Failure Postcondition(s) [a.k.a. the Minimal Guarantee]: The ATM was unable to get a specified amount from the cheque or the amount found on the cheque was not confirmed by the user. User's bank account is not updated by any amount.<br/> 
+Extension Points: none <br/>
 
 
 `> 12. Change PIN`<br/>
