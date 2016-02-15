@@ -56,7 +56,9 @@ Trigger : User sends a signal to the ATM indicating that he wants to access his 
 Flow of events <br/>
 a.The user selects the option, to access their account though card. <br/>
 b. The machine process the signal the returns the corresponding panel to the main frame.<br/>
-c. The user is asked to input the password of there account. <br/>
+c. The user is asked to input the card of their choice into the machine. <br/>
+d. The machine reads the users card and processes it. <br/>
+e. If there are no errors then the user is presented with a welcome panel, that contains all of the options they can perform. <br/>
 
 Special Requirements: none <br/>
 Preconditions : User must have the card ready, ATM must not be busy and be ready to process the signal from the user <br/>
@@ -74,55 +76,81 @@ Extension Points: none<br/>
 Brief Description : This User Case describes the Card Read Error process and it is called from the card reading process when there is an error. <br/>
 Primary User : ATM <br/>
 Secondary User : User<br/>
-Triggers : User inputs the card in wrong direction or input the incorrect PIN number <br/> 
-a. The machine cannot successfully read the user's ATM card.<br/>
+Triggers : User inputs the card in wrong direction  <br/> 
+
+a. After the machine reads the users card it notices an error. <br/>
+b. The machine sends an error signal to the main system. <br/>
+c. The main system, returns an panel with, possible solutions regarding to that particular error. <br/>
+d. The user is presented with an panel that contains the information regarding the error<br/>
 b. The machine dispenses the user's card and displays a message on screen to try again.<br/>
 c. The display returns to the start screen<br />
 
 Special Requierments : none <br/>
 
-Preconditions : the user must have inputted a wrong PIN number and the ATM machine must not be busy, in order to process the error <br/>
+Preconditions : the user must have inputted the card in wrong direction and ATM machine must not be busy, in order to process the error <br/>
 
 Postconditions<br/>
 
-Success Postcondition(s) [a.k.a. the Success Guarantee]:The user is successfully asked from the ATM machine whether if they want to exit or try inputting the card or to input the correct PIN number <br/>
+Success Postcondition(s) [a.k.a. the Success Guarantee]:The user is successfully asked from the ATM machine whether if they want to exit or try inputting the card again.<br/>
 
 Failure Postcondition(s) [a.k.a. the Minimal Guarantee] : The user is not asked whether to exit or to try it again, because the ATM machine was not successful with processing the error signal. <br/>
 
 Extension points : none <br/>
 
+
+
+
 `> 5. User enters pin`<br/>
-Brief Description : This User case describes 
+Brief Description : This User case describes a situation where the user wants to input their PIN number. <br/>
 Primary User : User<br/>
 Secondary User : ATM<br/>
 Triggers - User wants to access the next step of their process, however there is security matter involved.<br/>
 
 Flow of Events<br/>
-a. The user is prompted for their PIN number. <br/>
-b. As the user inputs the number, the machine masks each character as * on screen.<br/>
-c. The user presses the next button to go to the next step.<br/>
 
-Postconditions: User must have a phone and the ATM can't be in a busy state where it cannot process the signal from the user and the user must have the card present. <br/>
-Success Postcondition(s) [a.k.a. the Success Guarantee]: User is granted permission to access their account through card. <br/>
+a. The user chooses an option that requires a security verification. <br/> 
+b. The machine receives a signal from the user panel, and returns a panel with a location for PIN number. <br/>
+c. The user is prompted for their PIN number. <br/>
+d. As the user inputs the number, the machine masks each character as * on screen.<br/>
+e. The user presses the next button to go to the next step.<br/>
+f. The machine compared the two PIN number and check whether if they match or not. The one that the user have inputted and the one in the database. <br/>
+g. If there are no errors then the user is presented with the next screen. <br/>
 
-Failure Postcondition(s) [a.k.a. the Minimal Guarantee] :User cannot access the account by card<br/>
+Postconditions: User must have choose an option where they need security verification. <br/>
+Success Postcondition(s) [a.k.a. the Success Guarantee]: User is granted permission to access the next step. <br/>
+
+Failure Postcondition(s) [a.k.a. the Minimal Guarantee] :User cannot access to the next step.<br/>
 
 Extension Points:None<br/>
 
 `> 6. AF: Incorrect PIN / Inactivity Timeout`<br/>
-Brief Description : This User case describes 
+Brief Description : This User case describes a situation where user input an incorrect PIN or user's session time have ran out. <br/>
 Primary User : ATM<br/>
 Secondary User : the user who inputted the wrong pin/ user who waited too long. <br/>
 Triggers - the user either inputted a wrong pin number or they waited too long, so the system have terminated. <br/>
 
 Flow of Events<br/>
-a. The machine tells the user that their password is wrong. <br/>
-b. The machine give a choice to the user whether to go back or to input the number again. <br/>
-c. The user chooses any option to proceed. <br/>
+a. The machine compares the two PIN number one received by the user and the other the one in the database. <br/>
+b. The machine sends a error signal to the main system, indicating an error.<br/>
+c. The main system returns a panel, that corresponds to the indicated error. <br/>
+d. The user is presented by the panel, that gives them the option whether to input the number again or exit out. <br/>
+e. The user chooses any option to proceed. <br/>
 
-a. The machine tells the user that their session is over, and the user have start from the beginning. <br/>
-b. The machine give a choice to the user either to start again or to exit.<br/>
-c. The user chooses any option to proceed. <br/>
+a. The machine's session time sends a signal to the main system, tell it that the user time have expired. <br/>
+b. The machine tells the user that their session is over, and the user have start from the beginning. <br/>
+c. The machine give a choice to the user either to start again or to exit.<br/>
+d. The user chooses any option to proceed. <br/>
+
+Special Requirements : none <br/>
+
+Preconditions : the user must have inputted a wrong PIN number or have used all of their session time. <br/>
+
+Post conditions<br/>
+
+Success Post condition(s) [a.k.a. the Success Guarantee]:The user is either successful at inputting the PIN number or start from the beginning. <br/>
+Failure Post condition(s) [a.k.a. the Minimal Guarantee] : The user is not able to retry at inputting the number or start from the beginning. <br/>
+
+Extension points : none <br/>
 
 `> 7. User withdrawing money`<br/>
 Brief Description : This User case describes 
