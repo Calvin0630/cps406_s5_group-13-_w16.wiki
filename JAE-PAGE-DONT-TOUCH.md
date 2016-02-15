@@ -305,7 +305,7 @@ b. once the user selects the account they are given the option to withdraw or de
 
 
 
-'>15. Print Receipt: Prints information about user's withdrawal. Includes current balance as well as amount withdrawn.<br/>
+`>15. Print Receipt: Prints information about user's withdrawal. Includes current balance as well as amount withdrawn.<br/>
 
 
 
