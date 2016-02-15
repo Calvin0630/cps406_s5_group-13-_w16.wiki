@@ -1,0 +1,364 @@
+`> > AF* Additional Function`
+
+
+`> 1. User accessing with phone.   `<br/>
+Brief Description : User wants to access their account through phone.<br/>
+Primary user : User<br/>
+Secondary user : ATM<br/>
+Trigger - the user selects the option to access their account with their phone. <br/>
+
+Flow of Events <br/>
+a. The user places their phone against the NFC reader of the ATM. <br/>
+b. The machine reads information from the user's phone. <br/>
+c. The machines checks the ID of the user and retrieves data from the data base. <br/>
+d. The machine displays basic personal information of the user on screen. (retrieved by the database)<br/>
+e. The user is prompted for their password in order to access the account. <br/>
+f. The machine checks the password and continues to process.  <br/>
+
+Postconditions: User must have a phone and the ATM can't be in a busy state where it cannot process the signal from the user. <br/>
+Success Postcondition(s) [a.k.a. the Success Guarantee]: User is granted permission to access their account through phone. <br/>
+
+Failure Postcondition(s) [a.k.a. the Minimal Guarantee] :User cannot access the account by phone<br/>
+
+Extension Points:None<br/>
+
+`> 2. AF: Incorrect information on NFC phone / Inactivity timeout`<br/>
+Brief Description : This User Case describes the Incorrect Information process<br/>
+Primary User : ATM<br/>
+Secondary User : User <br/>
+Trigger - invalid input of the user`s password. <br/>
+
+Flow of Events.<br/>
+a. The machine compares the password with the password in the database. <br/>
+b. The machine identifies the input password as incorrect. <br/>
+c. The machine sends the user with a message telling that they have inputted an invalid password. <br/>
+d. The machine gives a choice whether to continue on or to exit. <br/>
+d. If the user chooses to continue the process above (after e) is repeated. <br/>
+
+Special Requirements : none<br/>
+Preconditions: the user must input a wrong Password from his phone, also the ATM machine have successfully compare the two passwords. One from the database and the other from the user. <br/>
+Postconditions<br/>
+
+Success Postcondition(s) [a.k.a. the Success Guarantee]: the user is successfully as whether if they want to exit or to retry entering the password.<br/>
+
+Failure Postcondition(s) [a.k.a. the Minimal Guarantee]: the user is not asked whether if they want to exit or to retry. And the ATM machine does not make any progress<br/> 
+
+Extension Points: none <br/> 
+
+
+
+`> 3. User accessing with card`<br/>
+Brief Description : User wants to access their account through card.<br/>
+Primary User : User 
+Secondary User : ATM 
+Trigger : User sends a signal to the ATM indicating that he wants to access his account through card <br/>
+
+Flow of events <br/>
+a.The user selects the option, to access their account though card. <br/>
+b. The machine process the signal the returns the corresponding panel to the main frame.<br/>
+c. The user is asked to input the password of there account. <br/>
+
+Special Requirements: none <br/>
+Preconditions : User must have the card ready, ATM must not be busy and be ready to process the signal from the user <br/>
+Postconditions <br/>
+Success Postcondition(s) [a.k.a. the Success Guarantee] : the user is granted access to their account by card.<br/> 
+Failure Postcondition(s) [a.k.a. the Minimal Guarantee] : the user cannot access their account by card. <br/>
+Extension Points: none<br/>
+
+
+
+
+
+
+`> 4. AF: Card read error (Such as card upside down or backwards)`<br/>
+Brief Description : This User Case describes the Card Read Error process and it is called from the card reading process when there is an error. <br/>
+Primary User : ATM <br/>
+Secondary User : User<br/>
+Triggers : User inputs the card in wrong direction or input the incorrect PIN number <br/> 
+a. The machine cannot successfully read the user's ATM card.<br/>
+b. The machine dispenses the user's card and displays a message on screen to try again.<br/>
+c. The display returns to the start screen<br />
+
+Special Requierments : none <br/>
+
+Preconditions : the user must have inputted a wrong PIN number and the ATM machine must not be busy, in order to process the error <br/>
+
+Postconditions<br/>
+
+Success Postcondition(s) [a.k.a. the Success Guarantee]:The user is successfully asked from the ATM machine whether if they want to exit or try inputting the card or to input the correct PIN number <br/>
+
+Failure Postcondition(s) [a.k.a. the Minimal Guarantee] : The user is not asked whether to exit or to try it again, because the ATM machine was not successful with processing the error signal. <br/>
+
+Extension points : none <br/>
+
+`> 5. User enters pin`<br/>
+Brief Description : This User case describes 
+Primary User : User<br/>
+Secondary User : ATM<br/>
+Triggers - User wants to access the next step of their process, however there is security matter involved.<br/>
+
+Flow of Events<br/>
+a. The user is prompted for their PIN number. <br/>
+b. As the user inputs the number, the machine masks each character as * on screen.<br/>
+c. The user presses the next button to go to the next step.<br/>
+
+Postconditions: User must have a phone and the ATM can't be in a busy state where it cannot process the signal from the user and the user must have the card present. <br/>
+Success Postcondition(s) [a.k.a. the Success Guarantee]: User is granted permission to access their account through card. <br/>
+
+Failure Postcondition(s) [a.k.a. the Minimal Guarantee] :User cannot access the account by card<br/>
+
+Extension Points:None<br/>
+
+`> 6. AF: Incorrect PIN / Inactivity Timeout`<br/>
+Brief Description : This User case describes 
+Primary User : ATM<br/>
+Secondary User : the user who inputted the wrong pin/ user who waited too long. <br/>
+Triggers - the user either inputted a wrong pin number or they waited too long, so the system have terminated. <br/>
+
+Flow of Events<br/>
+a. The machine tells the user that their password is wrong. <br/>
+b. The machine give a choice to the user whether to go back or to input the number again. <br/>
+c. The user chooses any option to proceed. <br/>
+
+a. The machine tells the user that their session is over, and the user have start from the beginning. <br/>
+b. The machine give a choice to the user either to start again or to exit.<br/>
+c. The user chooses any option to proceed. <br/>
+
+`> 7. User withdrawing money`<br/>
+Brief Description : This User case describes 
+Primary User : User<br/>
+Secondary User : ATM<br/>
+Triggers - the user press a button to get the money out of their account. <br/>
+
+Flow of Events<br/>
+a. The user presses a button to withdraw money. <br/>
+b. The machine displays all available accounts to withdraw money from. <br />
+c. The user selects an account.
+d. The machine displays preset withdraw amounts as well as a custom option. <br/>
+e. The user either selects a preset or custom and inputs the amount of money they want. <br/>
+f. The machine checks for the amount and whether it is a valid amount (eg. multiple of 10) <br/>
+g. The machine checks if the withdraw amount is greater than the account total and if not, continues. <br/>
+h. The machine withdraws the money. <br/>
+i. The machine asks the user if they want a receipt or to exit. <br/>
+j. The user chooses their option and the ATM either exits or prints a receipt then exits. <br/>
+
+Special Requirements: none <br/>
+Preconditions : User has accessed their account through NFC or card and PIN login procedure. <br/>
+Postconditions <br/>
+Success Postcondition(s) [a.k.a. the Success Guarantee] : the user withdraws a valid amount of money.<br/> 
+Failure Postcondition(s) [a.k.a. the Minimal Guarantee] : the user cannot withdraw any money. <br/>
+Extension Points: 
+8. The withdrawal amount entered is invalid.<br/>
+9. The ATM has no more money to dispense.<br />
+
+`> 8. AF: Invalid amount (0 or > Balance)``<br/>
+Brief Description : This User case describes the process where the user enters an invalid withdrawal amount.
+Primary user : User<br/>
+Secondary User : ATM<br/>
+Triggers - when the user inputs invalid amount of money, from the withdrawing process. <br/>
+
+Flow of Events<br/>
+a. The machine finds the withdraw amount is either not divisible by ten, greater than the account total, or greater than the maximum withdraw amount per day.<br/>
+b. The machine displays a message to the user and provides a retry and exit option. <br/>
+c. If the user chooses retry, return to 7, otherwise exit. <br/>
+
+Special Requirements: none <br/>
+Preconditions : User has accessed their account through NFC or card and PIN login procedure. <br/>
+Postconditions <br/>
+Success Postcondition(s) [a.k.a. the Success Guarantee] : the user withdraws a valid amount of money.<br/> 
+Failure Postcondition(s) [a.k.a. the Minimal Guarantee] : the user cannot withdraw any money. <br/>
+Extension Points: none<br/>
+
+`> 9. AF: Machine capacity`
+Brief Description : This use case describes the situation where the ATM has no money remaining.
+Primary user : ATM<br/>
+Secondary User : User<br/>
+Triggers - when the ATM detects that it has depleted its cash reserve. <br/>
+
+Flow of Events<br/>
+a. The User has logged into the machine through NFC or card and pin login.<br/>
+b. The machine checks its money reserve and finds it has no bills remaining.<br />
+c. The machine displays a message on screen that the user will not be able to withdraw any money. <br />
+d. The machine displays the primary option screen to the user<br />
+
+Special Requirements: The money inside the ATM has been depleted and a user has logged in. <br/>
+Preconditions : User has accessed their account through NFC or card and PIN login procedure. <br/>
+Postconditions <br/>
+Success Postcondition(s) [a.k.a. the Success Guarantee] : the user completes any operations besides withdrawal.<br/> 
+Failure Postcondition(s) [a.k.a. the Minimal Guarantee] : the user attempts to withdraw money. <br/>
+Extension Points: none<br/>
+
+`> 10. User deposits cash`<br/>
+Brief Description : This User case describes 
+Primary user : User<br/>
+
+Secondary User : ATM <br/>
+
+Triggers - the user selects the Deposit option. <br/>
+
+
+Flow of Events<br/>
+
+a. The user selects the option to deposit money. <br/>
+b. The machine displays the user's accounts and prompts the user to select which account to deposit into.<br />
+c. The machine send a panel to the user asking the method of their input. <br/>
+d. The user selects their option and the process continues. <br/>
+e. The machine displays the corresponding panel to the user. <br/>
+f. The machine ask for the money to be inputted to the retrieving box. <br/>
+g. The machine counts the money, and how much they have inputted. <br/>
+h. The machines ask for a confirmation regarding the amount of money. <br/>
+i. The user confirms the amount. <br/>
+j. The machine adds the amount to the user's account. <br/>
+k. The machine informs the user and ask whether to exit or to do another operation. <br/>
+l. The user select their option and continues on. <br/>
+
+`> 11. User deposits cheque`<br/>
+Brief Description : The operation of the ATM system in the case of user depositing by cheque.<br/>
+Primary Actor: User<br/>
+Secondary Actor: ATM System<br/>
+Trigger: User has selected to deposit a cheque.<br/>
+Pre-conditions: User has passed verification phase and while in deposit menu, has selected method of cheque.<br/>
+Flow of events:<br/>
+a.  User has selected to deposit by cheque.<br/>
+b.  System prepares for insertion of cheque.<br/>
+c.  System takes in cheque.<br/>
+d.  Using interior hardware (camera) and recognition software, gets amount represented by cheque.<br/>
+    May have error.<br/>
+e.  Confirms with user amount on cheque.<br/>
+    Either correct, or error.<br/>
+Successful post-condition: Amount is deposited into account.<br/>
+Unsuccessful post-condition: Cheque is returned with error message on screen, prompting user to try again.<br/>
+
+`> 12. Check Balance`<br/>
+Brief Description : This User case describes the situation where user wants to check the balance of their account<br/>
+Primary User : User<br/>
+Secondary user : ATM<br/>
+Trigger - the user selects the Check Balance option.<br/> 
+
+Flow of Events <br/>
+a. The user selects the Check Balance option. <br/>
+b. The machine starts to search for the users matching ID in the database. <br/>
+d. The machine brings back the corresponding amount of money from the database (which have the matching ID)<br/>
+e. The machine send the user a panel with all of the information and displays it. <br/>
+f. The machine also give the user choice to whether exit of execute another process.<br/>
+h. The user checks the amount, and select one of the option to continue. <br/>
+
+
+`> 13. Change PIN`<br/>
+Brief Description : This User case describes the situation where the user wants to change the PIN number <br/>
+
+Secondary users: the machine<br/>
+
+triggers: the user decides to change their pin.<br/>
+
+Flow of events:<br/>
+a. the user selects the options menu from the main screen.<br/>
+b. the user selects change pin from the list of options<br/>
+c. the user is prompted to enter their current pin<br/>
+d. the user must enter their new pin.<br/>
+e. the user is prompted to re enter their pin<br/>
+f. the user is then shown a confirmation screen with an option to go back to the main menu<br/>
+g. the machine updates the database.<br/>
+
+
+`> 14. Select Account: Allows user to select which account to draw from, chequeing savings etc.`<br/>
+Brief Description : This User case describes the situation where they get the option to choose between accounts<br/>
+Primary User : User<br/>
+Secondary users: the machine.<br/>
+
+
+triggers: the user selects the option to switch between their accounts.<br/>
+
+
+Flow of events:<br/>
+a. the user is shown a list of accounts associated with their card.<br/>
+b. once the user selects the account they are given the option to withdraw or deposit money.<br/>
+
+
+
+'>15. Print Receipt: Prints information about user's withdrawal. Includes current balance as well as amount withdrawn.<br/>
+
+
+
+Brief Description : This User case describes the situation where the machine prints out a information regarding the users balance.<br/>
+Primary User : User <br/>
+Secondary users: the machine<br/>
+
+triggers: the user selects the option to print a receipt<br/>
+
+Flow of events:<br/>
+
+a. the machine creates a formatted string that includes all of the relevant information (ie. date, withdrawal amount, current balance)<br/>
+b. the machine sends the string to printer.<br/>
+c. the receipt is printed.<br/>
+d. the user is logged out of the system.<br/>
+
+
+
+`> 16. Transfer Money between accounts`<br/>
+Brief Description : This User case describes <br/> 
+Primary User : User <br/>
+Secondary User : ATM <br/>
+Triggers : In the main frame the user selects the option to send money to another account. <br/>
+
+Flow of Events<br/>
+a. The user selects the option to send money to another account. <br/>
+b. The machine gets that information and process it, returns a corresponding panel to the main frame.<br/>
+c. The user inputs the account number of which they want to send the money to. <br/>
+d. The machine check if that account exist and returns the next panel.<br/>
+e. The user inputs the amount of money they want to send <br/>
+f. The machine checks if there are enough amount of money in the users account if there are no error, then subtract the amount of money from the users account and add that amount to the given account.<br/>
+g. The machine sends a success message back to the main frame<br/>
+Special Requirements : none <br/>
+Preconditions : The user must have enough money to send and the account must exist.<br/>
+
+Postconditions 
+Successful Post conditions : The user is presented with a message telling them that the money was succesfully sent.<br/>
+Failure Post conditions : The user is not presented with the message and the transfer fails.<br/> 
+
+`> 17. Change Display Language`<br/>
+Brief Description : This User case describes the change display language process, and it is called from the main frame when the user presses the corresponding button. <br/>
+
+Primary user : User <br/>
+Secondary User : ATM <br/>
+Triggers :in the main frame user chooses the correct button to change the language display option and that signal is successfully processed to the ATM machine. <br/> 
+
+Flow of Events <br/>
+a. From the main frame the user selects the option to change the language.<br/>
+b. The machine receives the signal and returns the corresponding panel back to the main frame.<br/>
+c. The user selects the language of their choice and returns the signal back to the user.<br/> 
+d. The machine receives the signal and find the corresponding data that are represented by the language of the users choice from the database. <br/>
+f. The user is presented a new main frame with the language of their choice.<br/>
+
+Special Requirements : none <br/>
+Preconditions : the user must have a preference for a language, and the machine cannot be in a busy state in order to process the signal.<br/>
+
+Postconditions 
+Successful Postconditions : The user is presented with the operating system with the language of their choice.<br/>
+Failure Postconditions : The user is not presented with the operating system of their choice and the ATM makes no progress.<br/> 
+
+Extension Points : none <br/>
+`> 18. Credit Card/Insurance/Electronic Bill Payment`<br/>
+Brief Description : This User case describes the general payment process. This use case is called from the ATM machine when the user chooses the correct responding button. <br/>
+Primary Actors : User <br/>
+Secondary Actor : ATM <br/>
+Trigger : User selects an option to pay a certain bill by the ATM and not physically. <br/>
+Flow of Events 
+a. The User selects the option to pay bill from the main screen <br/>
+b. The machine gives a list of choice, of what kins of bill that they can pay.<br/> 
+c. The user selects on of the options from the list. <br/>
+d. The machine process that signal and returns a corresponding panel to the main frame.<br/>
+e. The user is asked to put in a amount they they want to pay and to press OK after. 
+f. The machine gets the OK signal and process the information, such as if the user have the right amount of money in their account <br/>
+g. If no error the machine successfully transfers the money to the other account, and prints out the done panel to the main frame. <br/>
+
+Special Requirements : none <br/>
+
+Preconditions : There must be an account where the user can send money to. <br/>
+
+Postconditions
+
+Success Postconditions : The user succesfully transfer the amount of money to the account they wanted. <br/>
+Failure Postconditions : The user was not able to send the money to the other account, because there was an error with one of the processing procedure<br/>
+
+Extension Points : none<br/> 
