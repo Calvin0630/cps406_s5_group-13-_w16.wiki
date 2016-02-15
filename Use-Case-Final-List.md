@@ -242,14 +242,6 @@ d.  Using interior hardware (camera) and recognition software, gets amount repre
 e.  Confirms with user amount on cheque.<br/>
     Either correct, or error.<br/>
 
-Special Requirements: none <br/>
-
-Pre-conditions: User has passed verification phase and while in deposit menu, has selected method of cheque.<br/>
-Postconditions <br/>
-Success Postcondition(s) [a.k.a. the Success Guarantee] : Amount is deposited into account.<br/>
-Failure Postcondition(s) [a.k.a. the Minimal Guarantee] :Cheque is returned with error message on screen, prompting user to try again.<br/>
-Extension Points: none. <br/>
-
 Special Requirements : The user has cash to deposit into account <br/>
 Preconditions: The user has selected the “Deposit Cash”<br/>
 Postconditions<br/>
@@ -270,14 +262,6 @@ d. The machine brings back the corresponding amount of money from the database (
 e. The machine send the user a panel with all of the information and displays it. <br/>
 f. The machine also give the user choice to whether exit of execute another process.<br/>
 h. The user checks the amount, and select one of the option to continue. <br/>
-
-Special Requirements: none <br/>
-
-Pre-conditions: User has passed verification phase and check the option to check the balance.<br/>
-Postconditions <br/>
-Success Postcondition(s) [a.k.a. the Success Guarantee] : User successfully check their account.<br/>
-Failure Postcondition(s) [a.k.a. the Minimal Guarantee] : User is not successful at checking their account and taken back to the main screen.<br/>
-Extension Points: none. <br/>
 
 Special Requirements : The user has a cheque  to deposit into account <br/>
 Preconditions: The user has selected the “Deposit Cheque” option<br/>
@@ -319,9 +303,12 @@ Secondary users: the machine.<br/>
 triggers: the user selects the option to switch between their accounts.<br/>
 
 Flow of events:<br/>
-a. the user is shown a list of accounts associated with their card.<br/>
-b. once the user selects the account they are given the option to withdraw or deposit money.<br/>
-
+a. the user selects an option that they can choose the account that they can work with<br/>
+b. The machine gets the signal and checks available account from the users database<br/>
+c. After checking all of the possible accounts the machine returns a panel where the all of the accounts are present<br/>
+d. The user chooses one account <br/>
+e. The machine receives a signal that contains the information regarding the newly chosen account. <br/>
+f. The user is present back to the main frame with the changed account as default<br/>
 
 Special Requirements: none <br/>
 
