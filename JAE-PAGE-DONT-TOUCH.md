@@ -154,7 +154,7 @@ Extension points : none <br/>
 
 
 `> 7. User withdrawing money`<br/>
-Brief Description : This User case describes 
+Brief Description : This User case describes a situation where the user withdraws money from their account. <br/>
 Primary User : User<br/>
 Secondary User : ATM<br/>
 Triggers - the user press a button to get the money out of their account. <br/>
@@ -176,12 +176,10 @@ Preconditions : User has accessed their account through NFC or card and PIN logi
 Postconditions <br/>
 Success Postcondition(s) [a.k.a. the Success Guarantee] : the user withdraws a valid amount of money.<br/> 
 Failure Postcondition(s) [a.k.a. the Minimal Guarantee] : the user cannot withdraw any money. <br/>
-Extension Points: 
-8. The withdrawal amount entered is invalid.<br/>
-9. The ATM has no more money to dispense.<br />
+Extension Points: none. <br/>
 
 `> 8. AF: Invalid amount (0 or > Balance)``<br/>
-Brief Description : This User case describes the process where the user enters an invalid withdrawal amount.
+Brief Description : This User case describes the process where the user enters an invalid withdrawal amount.<br/>
 Primary user : User<br/>
 Secondary User : ATM<br/>
 Triggers - when the user inputs invalid amount of money, from the withdrawing process. <br/>
