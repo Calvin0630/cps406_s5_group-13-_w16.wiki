@@ -130,9 +130,11 @@ Secondary User : the user who inputted the wrong pin/ user who waited too long. 
 Triggers - the user either inputted a wrong pin number or they waited too long, so the system have terminated. <br/>
 
 Flow of Events<br/>
-a. The machine tells the user that their password is wrong. <br/>
-b. The machine give a choice to the user whether to go back or to input the number again. <br/>
-c. The user chooses any option to proceed. <br/>
+a. The machine compares the two PIN number one received by the user and the other the one in the database. <br/>
+b. The machine sends a error signal to the main system, indicating an error.<br/>
+c. The main system returns a panel, that corresponds to the indicated error. <br/>
+d. The user is presented by the panel, that gives them the option whether to input the number again or exit out. <br/>
+e. The user chooses any option to proceed. <br/>
 
 a. The machine tells the user that their session is over, and the user have start from the beginning. <br/>
 b. The machine give a choice to the user either to start again or to exit.<br/>
