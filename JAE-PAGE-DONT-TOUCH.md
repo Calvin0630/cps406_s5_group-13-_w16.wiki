@@ -178,7 +178,7 @@ Success Postcondition(s) [a.k.a. the Success Guarantee] : the user withdraws a v
 Failure Postcondition(s) [a.k.a. the Minimal Guarantee] : the user cannot withdraw any money. <br/>
 Extension Points: none. <br/>
 
-> 8. AF: Invalid amount (0 or > Balance)`<br/>
+ 8. AF: Invalid amount (0 or > Balance)`<br/>
  Brief Description : This User case describes the process where the user enters an invalid withdrawal amount. <br/>
  Primary user : User<br/>
  Secondary User : ATM System<br/>
@@ -195,26 +195,8 @@ Failure Postcondition(s) [a.k.a. the Minimal Guarantee] : the user cannot withdr
  Extension Points: none <br/>
 
 
-`> 9. AF: Machine capacity`
-Brief Description : This use case describes the situation where the ATM has no money remaining.
-Primary user : ATM<br/>
-Secondary User : User<br/>
-Triggers - when the ATM detects that it has depleted its cash reserve. <br/>
 
-Flow of Events<br/>
-a. The User has logged into the machine through NFC or card and pin login.<br/>
-b. The machine checks its money reserve and finds it has no bills remaining.<br />
-c. The machine displays a message on screen that the user will not be able to withdraw any money. <br />
-d. The machine displays the primary option screen to the user<br />
-
-Special Requirements: The money inside the ATM has been depleted and a user has logged in. <br/>
-Preconditions : User has accessed their account through NFC or card and PIN login procedure. <br/>
-Postconditions <br/>
-Success Postcondition(s) [a.k.a. the Success Guarantee] : the user completes any operations besides withdrawal.<br/> 
-Failure Postcondition(s) [a.k.a. the Minimal Guarantee] : the user attempts to withdraw money. <br/>
-Extension Points: none<br/>
-
-`> 10. User deposits cash`<br/>
+`> 9. User deposits cash`<br/>
 Brief Description : This User case describes 
 Primary user : User<br/>
 
@@ -238,7 +220,7 @@ j. The machine adds the amount to the user's account. <br/>
 k. The machine informs the user and ask whether to exit or to do another operation. <br/>
 l. The user select their option and continues on. <br/>
 
-`> 11. User deposits cheque`<br/>
+`> 10. User deposits cheque`<br/>
 Brief Description : The operation of the ATM system in the case of user depositing by cheque.<br/>
 Primary Actor: User<br/>
 Secondary Actor: ATM System<br/>
@@ -255,7 +237,7 @@ e.  Confirms with user amount on cheque.<br/>
 Successful post-condition: Amount is deposited into account.<br/>
 Unsuccessful post-condition: Cheque is returned with error message on screen, prompting user to try again.<br/>
 
-`> 12. Check Balance`<br/>
+`> 11. Check Balance`<br/>
 Brief Description : This User case describes the situation where user wants to check the balance of their account<br/>
 Primary User : User<br/>
 Secondary user : ATM<br/>
@@ -270,7 +252,7 @@ f. The machine also give the user choice to whether exit of execute another proc
 h. The user checks the amount, and select one of the option to continue. <br/>
 
 
-`> 13. Change PIN`<br/>
+`> 12. Change PIN`<br/>
 Brief Description : This User case describes the situation where the user wants to change the PIN number <br/>
 
 Secondary users: the machine<br/>
@@ -287,7 +269,7 @@ f. the user is then shown a confirmation screen with an option to go back to the
 g. the machine updates the database.<br/>
 
 
-`> 14. Select Account: Allows user to select which account to draw from, chequeing savings etc.`<br/>
+`> 13. Select Account: Allows user to select which account to draw from, chequeing savings etc.`<br/>
 Brief Description : This User case describes the situation where they get the option to choose between accounts<br/>
 Primary User : User<br/>
 Secondary users: the machine.<br/>
@@ -302,7 +284,7 @@ b. once the user selects the account they are given the option to withdraw or de
 
 
 
-`>15. Print Receipt: Prints information about user's withdrawal. Includes current balance as well as amount withdrawn.<br/>
+`>14. Print Receipt: Prints information about user's withdrawal. Includes current balance as well as amount withdrawn.<br/>
 
 
 
@@ -321,7 +303,7 @@ d. the user is logged out of the system.<br/>
 
 
 
-`> 16. Transfer Money between accounts`<br/>
+`> 15. Transfer Money between accounts`<br/>
 Brief Description : This User case describes <br/> 
 Primary User : User <br/>
 Secondary User : ATM <br/>
@@ -342,7 +324,7 @@ Postconditions
 Successful Post conditions : The user is presented with a message telling them that the money was succesfully sent.<br/>
 Failure Post conditions : The user is not presented with the message and the transfer fails.<br/> 
 
-`> 17. Change Display Language`<br/>
+`> 16. Change Display Language`<br/>
 Brief Description : This User case describes the change display language process, and it is called from the main frame when the user presses the corresponding button. <br/>
 
 Primary user : User <br/>
@@ -364,7 +346,7 @@ Successful Postconditions : The user is presented with the operating system with
 Failure Postconditions : The user is not presented with the operating system of their choice and the ATM makes no progress.<br/> 
 
 Extension Points : none <br/>
-`> 18. Credit Card/Insurance/Electronic Bill Payment`<br/>
+`> 17. Credit Card/Insurance/Electronic Bill Payment`<br/>
 Brief Description : This User case describes the general payment process. This use case is called from the ATM machine when the user chooses the correct responding button. <br/>
 Primary Actors : User <br/>
 Secondary Actor : ATM <br/>
