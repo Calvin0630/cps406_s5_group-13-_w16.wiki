@@ -284,26 +284,29 @@ b. once the user selects the account they are given the option to withdraw or de
 
 
 '>14. Print Receipt: Prints information about user's withdrawal. Includes current balance as well as amount withdrawn.<br/>
-
-
-
 Brief Description : This User case describes the situation where the machine prints out a information regarding the users balance.<br/>
 Primary User : User <br/>
 Secondary users: the machine<br/>
-
 triggers: the user selects the option to print a receipt<br/>
-
 Flow of events:<br/>
+a. User selects an option where they receives a receipt. <br/>
+b. The machine reads the signal and sends it to the main system.<br/>
+c. the machine creates a formatted string that includes all of the relevant information (ie. date, withdrawal amount, current balance)<br/>
+d. the machine sends the string to printer.<br/>
+e. the receipt is printed.<br/>
+f. the user receives the receipt and proceeds on. <br/>
 
-a. the machine creates a formatted string that includes all of the relevant information (ie. date, withdrawal amount, current balance)<br/>
-b. the machine sends the string to printer.<br/>
-c. the receipt is printed.<br/>
-d. the user is logged out of the system.<br/>
+Special Requirements : none <br/>
+Preconditions : The user must have enough money to send and the account must exist.<br/>
 
+Postconditions 
+Successful Post conditions : The user is presented with a message telling them that the money was succesfully sent.<br/>
+Failure Post conditions : The user is not presented with the message and the transfer fails.<br/> 
+Extension Points : none <br/>
 
 
 `> 15. Transfer Money between accounts`<br/>
-Brief Description : This User case describes <br/> 
+Brief Description : This User case describes a situation where the user wants to transfer money between two accounts. <br/> 
 Primary User : User <br/>
 Secondary User : ATM <br/>
 Triggers : In the main frame the user selects the option to send money to another account. <br/>
@@ -316,12 +319,15 @@ d. The machine check if that account exist and returns the next panel.<br/>
 e. The user inputs the amount of money they want to send <br/>
 f. The machine checks if there are enough amount of money in the users account if there are no error, then subtract the amount of money from the users account and add that amount to the given account.<br/>
 g. The machine sends a success message back to the main frame<br/>
+
 Special Requirements : none <br/>
 Preconditions : The user must have enough money to send and the account must exist.<br/>
 
 Postconditions 
 Successful Post conditions : The user is presented with a message telling them that the money was succesfully sent.<br/>
 Failure Post conditions : The user is not presented with the message and the transfer fails.<br/> 
+Extension Points : none <br/>
+
 
 `> 16. Change Display Language`<br/>
 Brief Description : This User case describes the change display language process, and it is called from the main frame when the user presses the corresponding button. <br/>
