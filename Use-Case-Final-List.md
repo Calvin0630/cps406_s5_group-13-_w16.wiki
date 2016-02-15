@@ -219,12 +219,20 @@ j. The machine adds the amount to the user's account. <br/>
 k. The machine informs the user and ask whether to exit or to do another operation. <br/>
 l. The user select their option and continues on. <br/>
 
+Special Requirements: none <br/>
+Preconditions : User has accessed their account through NFC or card and PIN login procedure and have the money to deposit<br/>
+Postconditions <br/>
+Success Postcondition(s) [a.k.a. the Success Guarantee] : the user is successful at depositing the money.<br/> 
+Failure Postcondition(s) [a.k.a. the Minimal Guarantee] : the user is not succesful at depositing their money. <br/>
+Extension Points: none. <br/>
+
+
 `> 10. User deposits cheque`<br/>
 Brief Description : The operation of the ATM system in the case of user depositing by cheque.<br/>
 Primary Actor: User<br/>
 Secondary Actor: ATM System<br/>
 Trigger: User has selected to deposit a cheque.<br/>
-Pre-conditions: User has passed verification phase and while in deposit menu, has selected method of cheque.<br/>
+
 Flow of events:<br/>
 a.  User has selected to deposit by cheque.<br/>
 b.  System prepares for insertion of cheque.<br/>
@@ -233,8 +241,15 @@ d.  Using interior hardware (camera) and recognition software, gets amount repre
     May have error.<br/>
 e.  Confirms with user amount on cheque.<br/>
     Either correct, or error.<br/>
-Successful post-condition: Amount is deposited into account.<br/>
-Unsuccessful post-condition: Cheque is returned with error message on screen, prompting user to try again.<br/>
+
+Special Requirements: none <br/>
+
+Pre-conditions: User has passed verification phase and while in deposit menu, has selected method of cheque.<br/>
+Postconditions <br/>
+Success Postcondition(s) [a.k.a. the Success Guarantee] : Amount is deposited into account.<br/>
+Failure Postcondition(s) [a.k.a. the Minimal Guarantee] :Cheque is returned with error message on screen, prompting user to try again.<br/>
+Extension Points: none. <br/>
+
 
 `> 11. Check Balance`<br/>
 Brief Description : This User case describes the situation where user wants to check the balance of their account<br/>
@@ -250,12 +265,19 @@ e. The machine send the user a panel with all of the information and displays it
 f. The machine also give the user choice to whether exit of execute another process.<br/>
 h. The user checks the amount, and select one of the option to continue. <br/>
 
+Special Requirements: none <br/>
+
+Pre-conditions: User has passed verification phase and check the option to check the balance.<br/>
+Postconditions <br/>
+Success Postcondition(s) [a.k.a. the Success Guarantee] : User successfully check their account.<br/>
+Failure Postcondition(s) [a.k.a. the Minimal Guarantee] : User is not successful at checking their account and taken back to the main screen.<br/>
+Extension Points: none. <br/>
+
 
 `> 12. Change PIN`<br/>
 Brief Description : This User case describes the situation where the user wants to change the PIN number <br/>
-
+Primary User : User <br/>
 Secondary users: the machine<br/>
-
 triggers: the user decides to change their pin.<br/>
 
 Flow of events:<br/>
@@ -267,20 +289,33 @@ e. the user is prompted to re enter their pin<br/>
 f. the user is then shown a confirmation screen with an option to go back to the main menu<br/>
 g. the machine updates the database.<br/>
 
+Special Requirements: none <br/>
+
+Pre-conditions: User has passed verification phase and check the option to change their password.<br/>
+Postconditions <br/>
+Success Postcondition(s) [a.k.a. the Success Guarantee] : User successfully at changing their password.<br/>
+Failure Postcondition(s) [a.k.a. the Minimal Guarantee] : User is not successful at changing their password and taken back to the main screen.<br/>
+Extension Points: none. <br/>
+
 
 `> 13. Select Account: Allows user to select which account to draw from, chequeing savings etc.`<br/>
-Brief Description : This User case describes the situation where they get the option to choose between accounts<br/>
+Brief Description : This User case describes the situation where they get the option to choose between differents account<br/>
 Primary User : User<br/>
 Secondary users: the machine.<br/>
-
-
 triggers: the user selects the option to switch between their accounts.<br/>
-
 
 Flow of events:<br/>
 a. the user is shown a list of accounts associated with their card.<br/>
 b. once the user selects the account they are given the option to withdraw or deposit money.<br/>
 
+
+Special Requirements: none <br/>
+
+Pre-conditions: User has passed verification phase and have multiple accounts where they can choose from.<br/>
+Postconditions <br/>
+Success Postcondition(s) [a.k.a. the Success Guarantee] : User successfully change the default account<br/>
+Failure Postcondition(s) [a.k.a. the Minimal Guarantee] : User is not successful at changing the account and taken back to the main frame.<br/>
+Extension Points: none. <br/>
 
 
 '>14. Print Receipt: Prints information about user's withdrawal. Includes current balance as well as amount withdrawn.<br/>
