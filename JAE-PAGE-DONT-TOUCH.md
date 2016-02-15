@@ -178,21 +178,20 @@ Success Postcondition(s) [a.k.a. the Success Guarantee] : the user withdraws a v
 Failure Postcondition(s) [a.k.a. the Minimal Guarantee] : the user cannot withdraw any money. <br/>
 Extension Points: none. <br/>
 
- 8. AF: Invalid amount (0 or > Balance)`<br/>
- Brief Description : This User case describes the process where the user enters an invalid withdrawal amount. <br/>
- Primary user : User<br/>
- Secondary User : ATM System<br/>
- Triggers - when the user inputs invalid amount of money during the withdrawing process. <br/>
+8. AF: Invalid amount (0 or > Balance)<br/>
+Brief Description : This User case describes the process where the user enters an invalid withdrawal amount. <br/>
+Primary user : User<br/>
+Secondary User : ATM System<br/>
+Triggers - when the user inputs invalid amount of money during the withdrawing process. <br/>
 Flow of Events<br/>
- a. The amount entered is either not divisible by available bills, greater than balance, greater than account limit.<br/>
- b. An error is displayed to the screen with an option to either return to previous screen. Special Requirements: none <br/>
- Preconditions : User has accessed their account through NFC or card and PIN login procedure, and is in withdraw window<br/>
- Postconditions <br/>
- Success Postcondition(s) [a.k.a. the Success Guarantee] : The user is returned to Withdrawal Screen <br/>
-
+a. The amount entered is either not divisible by available bills, greater than balance, greater than account limit.<br/>
+b. An error is displayed to the screen with an option to either return to previous screen. Special Requirements: none <br/>
+Preconditions : User has accessed their account through NFC or card and PIN login procedure, and is in withdraw window<br/>
+Postconditions <br/>
+Success Postcondition(s) [a.k.a. the Success Guarantee] : The user is returned to Withdrawal Screen <br/>
 Failure Postcondition(s) [a.k.a. the Minimal Guarantee] : the user cannot withdraw any money. <br/>
 
- Extension Points: none <br/>
+Extension Points: none <br/>
 
 
 
