@@ -136,9 +136,22 @@ c. The main system returns a panel, that corresponds to the indicated error. <br
 d. The user is presented by the panel, that gives them the option whether to input the number again or exit out. <br/>
 e. The user chooses any option to proceed. <br/>
 
-a. The machine tells the user that their session is over, and the user have start from the beginning. <br/>
-b. The machine give a choice to the user either to start again or to exit.<br/>
-c. The user chooses any option to proceed. <br/>
+a. The machine's session time sends a signal to the main system, tell it that the user time have expired. <br/>
+b. The machine tells the user that their session is over, and the user have start from the beginning. <br/>
+c. The machine give a choice to the user either to start again or to exit.<br/>
+d. The user chooses any option to proceed. <br/>
+
+Special Requirements : none <br/>
+
+Preconditions : the user must have inputted a wrong PIN number or have used all of their session time. <br/>
+
+Post conditions<br/>
+
+Success Post condition(s) [a.k.a. the Success Guarantee]:The user is either successful at inputting the PIN number or start from the beginning. <br/>
+Failure Post condition(s) [a.k.a. the Minimal Guarantee] : The user is not able to retry at inputting the number or start from the beginning. <br/>
+
+Extension points : none <br/>
+
 
 `> 7. User withdrawing money`<br/>
 Brief Description : This User case describes 
