@@ -178,23 +178,22 @@ Success Postcondition(s) [a.k.a. the Success Guarantee] : the user withdraws a v
 Failure Postcondition(s) [a.k.a. the Minimal Guarantee] : the user cannot withdraw any money. <br/>
 Extension Points: none. <br/>
 
-`> 8. AF: Invalid amount (0 or > Balance)``<br/>
-Brief Description : This User case describes the process where the user enters an invalid withdrawal amount.<br/>
-Primary user : User<br/>
-Secondary User : ATM<br/>
-Triggers - when the user inputs invalid amount of money, from the withdrawing process. <br/>
-
+> 8. AF: Invalid amount (0 or > Balance)`<br/>
+ Brief Description : This User case describes the process where the user enters an invalid withdrawal amount. <br/>
+ Primary user : User<br/>
+ Secondary User : ATM System<br/>
+ Triggers - when the user inputs invalid amount of money during the withdrawing process. <br/>
 Flow of Events<br/>
-a. The machine finds the withdraw amount is either not divisible by ten, greater than the account total, or greater than the maximum withdraw amount per day.<br/>
-b. The machine displays a message to the user and provides a retry and exit option. <br/>
-c. If the user chooses retry, return to 7, otherwise exit. <br/>
+ a. The amount entered is either not divisible by available bills, greater than balance, greater than account limit.<br/>
+ b. An error is displayed to the screen with an option to either return to previous screen. Special Requirements: none <br/>
+ Preconditions : User has accessed their account through NFC or card and PIN login procedure, and is in withdraw window<br/>
+ Postconditions <br/>
+ Success Postcondition(s) [a.k.a. the Success Guarantee] : The user is returned to Withdrawal Screen <br/>
 
-Special Requirements: none <br/>
-Preconditions : User has accessed their account through NFC or card and PIN login procedure. <br/>
-Postconditions <br/>
-Success Postcondition(s) [a.k.a. the Success Guarantee] : the user withdraws a valid amount of money.<br/> 
 Failure Postcondition(s) [a.k.a. the Minimal Guarantee] : the user cannot withdraw any money. <br/>
-Extension Points: none<br/>
+
+ Extension Points: none <br/>
+
 
 `> 9. AF: Machine capacity`
 Brief Description : This use case describes the situation where the ATM has no money remaining.
@@ -389,3 +388,4 @@ Success Postconditions : The user succesfully transfer the amount of money to th
 Failure Postconditions : The user was not able to send the money to the other account, because there was an error with one of the processing procedure<br/>
 
 Extension Points : none<br/> 
+
