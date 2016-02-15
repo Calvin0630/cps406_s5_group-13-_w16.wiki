@@ -177,7 +177,8 @@ Success Postcondition(s) [a.k.a. the Success Guarantee] : the user withdraws a v
 Failure Postcondition(s) [a.k.a. the Minimal Guarantee] : the user cannot withdraw any money. <br/>
 Extension Points: none. <br/>
 
-8. AF: Invalid amount (0 or > Balance)<br/>
+8.  AF: Invalid amount (0 or > Balance)<br/>
+`> 8. AF: Invalid amount (0 or > Balance)<br/>
 Brief Description : This User case describes the process where the user enters an invalid withdrawal amount. <br/>
 Primary user : User<br/>
 Secondary User : ATM System<br/>
@@ -195,7 +196,7 @@ Extension Points: none <br/>
 
 
 `> 9. User deposits cash`<br/>
-Brief Description : This User case describes 
+Brief Description : This User case describes a situation where user deposit cash<br/>
 Primary user : User<br/>
 
 Secondary User : ATM <br/>
