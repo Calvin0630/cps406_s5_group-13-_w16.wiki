@@ -1,5 +1,5 @@
 `> > AF* Additional Function`
-
+TOUCH <br/>
 
 `> 1. User accessing with phone.   `<br/>
 Brief Description : User wants to access their account through phone.<br/>
